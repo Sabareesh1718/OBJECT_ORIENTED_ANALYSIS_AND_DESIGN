@@ -1,0 +1,1102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<XMI verified="false" xmi.version="1.2" timestamp="2026-11-27T23:35:00" xmlns:UML="http://schema.omg.org/spec/UML/1.3">
+ <XMI.header>
+  <XMI.documentation>
+   <XMI.exporter>umbrello uml modeller http://umbrello.kde.org</XMI.exporter>
+   <XMI.exporterVersion>1.6.10</XMI.exporterVersion>
+   <XMI.exporterEncoding>UnicodeUTF8</XMI.exporterEncoding>
+  </XMI.documentation>
+  <XMI.metamodel xmi.version="1.3" href="UML.xml" xmi.name="UML"/>
+ </XMI.header>
+ <XMI.content>
+  <UML:Model isSpecification="false" isAbstract="false" isLeaf="false" xmi.id="m1" isRoot="false" name="UML Model">
+   <UML:Namespace.ownedElement>
+    <UML:Stereotype visibility="public" isSpecification="false" namespace="m1" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="folder" name="folder"/>
+    <UML:Stereotype visibility="public" isSpecification="false" namespace="m1" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="datatype" name="datatype"/>
+    <UML:Stereotype visibility="public" isSpecification="false" namespace="m1" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="interface" name="interface"/>
+    <UML:Model visibility="public" isSpecification="false" namespace="m1" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="Logical View" name="Logical View">
+     <UML:Namespace.ownedElement>
+      <UML:Package stereotype="folder" visibility="public" isSpecification="false" namespace="Logical View" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="Datatypes" name="Datatypes">
+       <UML:Namespace.ownedElement>
+        <UML:DataType stereotype="datatype" visibility="public" isSpecification="false" namespace="Datatypes" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="dt_int" name="int"/>
+        <UML:DataType stereotype="datatype" visibility="public" isSpecification="false" namespace="Datatypes" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="dt_char" name="char"/>
+        <UML:DataType stereotype="datatype" visibility="public" isSpecification="false" namespace="Datatypes" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="dt_bool" name="bool"/>
+        <UML:DataType stereotype="datatype" visibility="public" isSpecification="false" namespace="Datatypes" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="dt_float" name="float"/>
+        <UML:DataType stereotype="datatype" visibility="public" isSpecification="false" namespace="Datatypes" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="dt_double" name="double"/>
+        <UML:DataType stereotype="datatype" visibility="public" isSpecification="false" namespace="Datatypes" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="dt_short" name="short"/>
+        <UML:DataType stereotype="datatype" visibility="public" isSpecification="false" namespace="Datatypes" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="dt_long" name="long"/>
+        <UML:DataType stereotype="datatype" visibility="public" isSpecification="false" namespace="Datatypes" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="dt_uint" name="unsigned int"/>
+        <UML:DataType stereotype="datatype" visibility="public" isSpecification="false" namespace="Datatypes" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="dt_ushort" name="unsigned short"/>
+        <UML:DataType stereotype="datatype" visibility="public" isSpecification="false" namespace="Datatypes" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="dt_ulong" name="unsigned long"/>
+        <UML:DataType stereotype="datatype" visibility="public" isSpecification="false" namespace="Datatypes" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="dt_string" name="string"/>
+        <UML:DataType stereotype="datatype" visibility="public" isSpecification="false" namespace="Datatypes" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="dt_date" name="date"/>
+       </UML:Namespace.ownedElement>
+      </UML:Package>
+      <UML:Class visibility="public" isSpecification="false" namespace="Logical View" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="ua19e116522c" name="SystemUser">
+       <UML:Classifier.feature>
+        <UML:Attribute visibility="private" isSpecification="false" xmi.id="u2222175b158" type="dt_int" name="userId"/>
+        <UML:Attribute visibility="private" isSpecification="false" xmi.id="ub663087807a" type="dt_string" name="username"/>
+        <UML:Attribute visibility="private" isSpecification="false" xmi.id="u64cfc4d364c" type="dt_string" name="passwordHash"/>
+        <UML:Operation visibility="public" isSpecification="false" isQuery="false" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="u1eb4ee72992" name="login()"/>
+        <UML:Operation visibility="public" isSpecification="false" isQuery="false" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="u8d459ae09b9" name="logout()"/>
+       </UML:Classifier.feature>
+      </UML:Class>
+      <UML:Class visibility="public" isSpecification="false" namespace="Logical View" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="ue2e95a81f56" name="Passenger">
+       <UML:Classifier.feature>
+        <UML:Attribute visibility="private" isSpecification="false" xmi.id="ude8f3a973dc" type="dt_string" name="passengerName"/>
+        <UML:Attribute visibility="private" isSpecification="false" xmi.id="ub7dc4d31342" type="dt_int" name="passengerAge"/>
+        <UML:Attribute visibility="private" isSpecification="false" xmi.id="u5d6d807988d" type="dt_int" name="trainNo"/>
+        <UML:Operation visibility="public" isSpecification="false" isQuery="false" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="uae77a5ab25d" name="searchTrains()"/>
+        <UML:Operation visibility="public" isSpecification="false" isQuery="false" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="u791ce1e3c54" name="bookTicket()"/>
+        <UML:Operation visibility="public" isSpecification="false" isQuery="false" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="ub3ec6327852" name="cancelTicket()"/>
+       </UML:Classifier.feature>
+      </UML:Class>
+      <UML:Class visibility="public" isSpecification="false" namespace="Logical View" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="ucea8f7334ed" name="CentralComputer">
+       <UML:Classifier.feature>
+        <UML:Attribute visibility="private" isSpecification="false" xmi.id="u2056a53c313" type="dt_int" name="systemId"/>
+        <UML:Attribute visibility="private" isSpecification="false" xmi.id="uc1b5356e77a" type="dt_int" name="activeSessions"/>
+        <UML:Operation visibility="public" isSpecification="false" isQuery="false" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="u59ff5faaedc" name="authenticate()"/>
+        <UML:Operation visibility="public" isSpecification="false" isQuery="false" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="u7e626c59ff6" name="checkStatus()"/>
+        <UML:Operation visibility="public" isSpecification="false" isQuery="false" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="ufd2bd54a8cd" name="processReservation()"/>
+       </UML:Classifier.feature>
+      </UML:Class>
+      <UML:Class visibility="public" isSpecification="false" namespace="Logical View" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="u79657195042" name="RailwayReservationSystem">
+       <UML:Classifier.feature>
+        <UML:Attribute visibility="private" isSpecification="false" xmi.id="u5e2840baf5b" type="dt_int" name="trainNo"/>
+        <UML:Attribute visibility="private" isSpecification="false" xmi.id="u9bc79451b8a" type="dt_string" name="trainName"/>
+        <UML:Attribute visibility="private" isSpecification="false" xmi.id="ua120fd1ebe7" type="dt_string" name="route"/>
+        <UML:Operation visibility="public" isSpecification="false" isQuery="false" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="u739f5bbd782" name="checkSeatAvailability()"/>
+        <UML:Operation visibility="public" isSpecification="false" isQuery="false" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="u937219bbabc" name="confirmReservation()"/>
+        <UML:Operation visibility="public" isSpecification="false" isQuery="false" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="ucc54e158d91" name="cancelBooking()"/>
+       </UML:Classifier.feature>
+      </UML:Class>
+      <UML:Class visibility="public" isSpecification="false" namespace="Logical View" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="u216d2035d38" name="Train">
+       <UML:Classifier.feature>
+        <UML:Attribute visibility="private" isSpecification="false" xmi.id="ue4d09c7400f" type="dt_int" name="trainNumber"/>
+        <UML:Attribute visibility="private" isSpecification="false" xmi.id="u0084216a36c" type="dt_string" name="source"/>
+        <UML:Attribute visibility="private" isSpecification="false" xmi.id="u8357fb755f6" type="dt_string" name="destination"/>
+        <UML:Operation visibility="public" isSpecification="false" isQuery="false" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="ud89d2eba78e" name="getSchedule()"/>
+        <UML:Operation visibility="public" isSpecification="false" isQuery="false" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="uaf5b7cf679a" name="getAvailableSeats()"/>
+       </UML:Classifier.feature>
+      </UML:Class>
+      <UML:Class visibility="public" isSpecification="false" namespace="Logical View" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="u25479a63357" name="CoachSeat">
+       <UML:Classifier.feature>
+        <UML:Attribute visibility="private" isSpecification="false" xmi.id="uaf20c04b05f" type="dt_string" name="coachNo"/>
+        <UML:Attribute visibility="private" isSpecification="false" xmi.id="u29c5dd3b53d" type="dt_int" name="seatNo"/>
+        <UML:Attribute visibility="private" isSpecification="false" xmi.id="ufb8d88123b7" type="dt_bool" name="isBooked"/>
+        <UML:Operation visibility="public" isSpecification="false" isQuery="false" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="ube2e739b0b1" name="allocate()"/>
+        <UML:Operation visibility="public" isSpecification="false" isQuery="false" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="u08763e54a0b" name="release()"/>
+       </UML:Classifier.feature>
+      </UML:Class>
+      <UML:Class visibility="public" isSpecification="false" namespace="Logical View" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="u99ba8a4c1ab" name="ETicket">
+       <UML:Classifier.feature>
+        <UML:Attribute visibility="private" isSpecification="false" xmi.id="u4f2723aa6f2" type="dt_long" name="pnrNumber"/>
+        <UML:Attribute visibility="private" isSpecification="false" xmi.id="ubdda44f9889" type="dt_date" name="journeyDate"/>
+        <UML:Attribute visibility="private" isSpecification="false" xmi.id="ue0269bb5c03" type="dt_float" name="fare"/>
+        <UML:Operation visibility="public" isSpecification="false" isQuery="false" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="u6526c84212b" name="generateTicket()"/>
+        <UML:Operation visibility="public" isSpecification="false" isQuery="false" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="ub60051f6afb" name="printTicket()"/>
+       </UML:Classifier.feature>
+      </UML:Class>
+      <UML:Interface visibility="public" isSpecification="false" namespace="Logical View" isAbstract="true" isLeaf="false" isRoot="false" xmi.id="ube0e073d413" name="IPaymentGateway" stereotype="interface">
+       <UML:Classifier.feature>
+        <UML:Operation visibility="public" isSpecification="false" isQuery="false" isAbstract="true" isLeaf="false" isRoot="false" xmi.id="u709e5c35caf" name="chargeFare()"/>
+        <UML:Operation visibility="public" isSpecification="false" isQuery="false" isAbstract="true" isLeaf="false" isRoot="false" xmi.id="u77427081571" name="refundFare()"/>
+       </UML:Classifier.feature>
+      </UML:Interface>
+      <UML:Generalization discriminator="" visibility="public" isSpecification="false" namespace="Logical View" child="ue2e95a81f56" xmi.id="u08e0ec2c4d7" parent="ua19e116522c" name=""/>
+      <UML:Association visibility="public" isSpecification="false" namespace="Logical View" xmi.id="u3fdd328c2f2" name="books">
+       <UML:Association.connection>
+        <UML:AssociationEnd changeability="changeable" visibility="public" isNavigable="true" isSpecification="false" xmi.id="u685e556cb3a" type="ue2e95a81f56" name="" multiplicity="1" aggregation="none"/>
+        <UML:AssociationEnd changeability="changeable" visibility="public" isNavigable="true" isSpecification="false" xmi.id="u962d9157daf" type="u99ba8a4c1ab" name="" multiplicity="0..*" aggregation="none"/>
+       </UML:Association.connection>
+      </UML:Association>
+      <UML:Association visibility="public" isSpecification="false" namespace="Logical View" xmi.id="u5d84c9ffd57" name="consistsOf">
+       <UML:Association.connection>
+        <UML:AssociationEnd changeability="changeable" visibility="public" isNavigable="true" isSpecification="false" xmi.id="u60a061bb41a" type="u216d2035d38" name="" multiplicity="1" aggregation="composite"/>
+        <UML:AssociationEnd changeability="changeable" visibility="public" isNavigable="true" isSpecification="false" xmi.id="u94769b9761f" type="u25479a63357" name="" multiplicity="1..*" aggregation="none"/>
+       </UML:Association.connection>
+      </UML:Association>
+      <UML:Association visibility="public" isSpecification="false" namespace="Logical View" xmi.id="u2891c3acc76" name="schedules">
+       <UML:Association.connection>
+        <UML:AssociationEnd changeability="changeable" visibility="public" isNavigable="true" isSpecification="false" xmi.id="u41b0fcaadf3" type="u79657195042" name="" multiplicity="1" aggregation="aggregate"/>
+        <UML:AssociationEnd changeability="changeable" visibility="public" isNavigable="true" isSpecification="false" xmi.id="u77d3f7e744d" type="u216d2035d38" name="" multiplicity="1..*" aggregation="none"/>
+       </UML:Association.connection>
+      </UML:Association>
+      <UML:Association visibility="public" isSpecification="false" namespace="Logical View" xmi.id="ueda0f70252a" name="queries">
+       <UML:Association.connection>
+        <UML:AssociationEnd changeability="changeable" visibility="public" isNavigable="false" isSpecification="false" xmi.id="u5604045f684" type="ucea8f7334ed" name="" multiplicity="1" aggregation="none"/>
+        <UML:AssociationEnd changeability="changeable" visibility="public" isNavigable="true" isSpecification="false" xmi.id="uf29dd917b6e" type="u79657195042" name="" multiplicity="1" aggregation="none"/>
+       </UML:Association.connection>
+      </UML:Association>
+      <UML:Dependency visibility="public" isSpecification="false" namespace="Logical View" supplier="u99ba8a4c1ab" xmi.id="ud773523bbe5" client="u79657195042" name="&lt;&lt;issues&gt;&gt;"/>
+      <UML:Abstraction visibility="public" isSpecification="false" namespace="Logical View" supplier="ube0e073d413" xmi.id="uea88c3f8d04" client="u99ba8a4c1ab" name="&lt;&lt;implements&gt;&gt;"/>
+      <UML:Association visibility="public" isSpecification="false" namespace="Logical View" xmi.id="ufcedaf2e8fe" name="forTrain">
+       <UML:Association.connection>
+        <UML:AssociationEnd changeability="changeable" visibility="public" isNavigable="true" isSpecification="false" xmi.id="u04d5459275d" type="u99ba8a4c1ab" name="" multiplicity="0..*" aggregation="none"/>
+        <UML:AssociationEnd changeability="changeable" visibility="public" isNavigable="true" isSpecification="false" xmi.id="u5e73566d9fc" type="u216d2035d38" name="" multiplicity="1" aggregation="none"/>
+       </UML:Association.connection>
+      </UML:Association>
+     </UML:Namespace.ownedElement>
+     <XMI.extension xmi.extender="umbrello">
+      <diagrams>
+       <diagram showopsig="1" linecolor="#ff0000" snapx="25" showattribassocs="1" snapy="25" linewidth="0" showattsig="1" textcolor="#000000" isopen="1" showpackage="1" showpubliconly="0" showstereotype="1" name="EXP06_class diagram" font="Sans Serif,9,-1,0,50,0,0,0,0,0" canvasheight="1000" canvaswidth="1550" localid="-1" snapcsgrid="0" showgrid="0" showops="1" griddotcolor="#d3d3d3" backgroundcolor="#ffffff" usefillcolor="1" fillcolor="#ffff00" zoom="100" xmi.id="ub404467cf59" documentation="" showscope="1" snapgrid="0" showatts="1" type="1">
+        <widgets>
+         <classwidget linecolor="#ff0000" usesdiagramfillcolor="0" linewidth="0" showoperations="1" textcolor="#000000" usesdiagramusefillcolor="0" showpubliconly="0" showpackage="1" x="60" showattributes="1" showattsigs="601" showstereotype="1" y="60" font="Sans Serif,9,-1,0,50,0,0,0,0,0" localid="u9df174631d3" width="210" isinstance="0" usefillcolor="1" fillcolor="#ffff00" xmi.id="ua19e116522c" showscope="1" height="134" showopsigs="601"/>
+         <classwidget linecolor="#ff0000" usesdiagramfillcolor="0" linewidth="0" showoperations="1" textcolor="#000000" usesdiagramusefillcolor="0" showpubliconly="0" showpackage="1" x="60" showattributes="1" showattsigs="601" showstereotype="1" y="340" font="Sans Serif,9,-1,0,50,0,0,0,0,0" localid="u23b3d659adc" width="210" isinstance="0" usefillcolor="1" fillcolor="#ffff00" xmi.id="ue2e95a81f56" showscope="1" height="152" showopsigs="601"/>
+         <classwidget linecolor="#ff0000" usesdiagramfillcolor="0" linewidth="0" showoperations="1" textcolor="#000000" usesdiagramusefillcolor="0" showpubliconly="0" showpackage="1" x="780" showattributes="1" showattsigs="601" showstereotype="1" y="60" font="Sans Serif,9,-1,0,50,0,0,0,0,0" localid="ub6b0be6374c" width="212" isinstance="0" usefillcolor="1" fillcolor="#ffff00" xmi.id="ucea8f7334ed" showscope="1" height="134" showopsigs="601"/>
+         <classwidget linecolor="#ff0000" usesdiagramfillcolor="0" linewidth="0" showoperations="1" textcolor="#000000" usesdiagramusefillcolor="0" showpubliconly="0" showpackage="1" x="1140" showattributes="1" showattsigs="601" showstereotype="1" y="340" font="Sans Serif,9,-1,0,50,0,0,0,0,0" localid="u431d20b236c" width="233" isinstance="0" usefillcolor="1" fillcolor="#ffff00" xmi.id="u79657195042" showscope="1" height="152" showopsigs="601"/>
+         <classwidget linecolor="#ff0000" usesdiagramfillcolor="0" linewidth="0" showoperations="1" textcolor="#000000" usesdiagramusefillcolor="0" showpubliconly="0" showpackage="1" x="780" showattributes="1" showattsigs="601" showstereotype="1" y="340" font="Sans Serif,9,-1,0,50,0,0,0,0,0" localid="ub849ffb6238" width="210" isinstance="0" usefillcolor="1" fillcolor="#ffff00" xmi.id="u216d2035d38" showscope="1" height="134" showopsigs="601"/>
+         <classwidget linecolor="#ff0000" usesdiagramfillcolor="0" linewidth="0" showoperations="1" textcolor="#000000" usesdiagramusefillcolor="0" showpubliconly="0" showpackage="1" x="780" showattributes="1" showattsigs="601" showstereotype="1" y="620" font="Sans Serif,9,-1,0,50,0,0,0,0,0" localid="uc48acbac852" width="210" isinstance="0" usefillcolor="1" fillcolor="#ffff00" xmi.id="u25479a63357" showscope="1" height="134" showopsigs="601"/>
+         <classwidget linecolor="#ff0000" usesdiagramfillcolor="0" linewidth="0" showoperations="1" textcolor="#000000" usesdiagramusefillcolor="0" showpubliconly="0" showpackage="1" x="420" showattributes="1" showattsigs="601" showstereotype="1" y="340" font="Sans Serif,9,-1,0,50,0,0,0,0,0" localid="u149a01934f1" width="210" isinstance="0" usefillcolor="1" fillcolor="#ffff00" xmi.id="u99ba8a4c1ab" showscope="1" height="134" showopsigs="601"/>
+         <interfacewidget linecolor="#ff0000" usesdiagramfillcolor="0" linewidth="0" showoperations="1" textcolor="#000000" usesdiagramusefillcolor="0" showpubliconly="0" showpackage="1" x="420" showstereotype="1" y="620" font="Sans Serif,9,-1,0,50,0,0,0,0,0" localid="ufbf95a4f042" width="233" isinstance="0" usefillcolor="1" fillcolor="#ffff00" xmi.id="ube0e073d413" showscope="1" height="110" showopsigs="601"/>
+        </widgets>
+        <messages/>
+        <associations>
+         <assocwidget indexa="1" indexb="1" usesdiagramusefillcolor="0" widgetaid="ue2e95a81f56" usesdiagramfillcolor="0" fillcolor="#ffff00" linecolor="#ff0000" seqnum="" totalcounta="2" xmi.id="u08e0ec2c4d7" widgetbid="ua19e116522c" totalcountb="2" type="500" textcolor="#000000" usefillcolor="1" linewidth="0" font="Sans Serif,9,-1,0,50,0,0,0,0,0">
+          <linepath layout="Polyline">
+           <startpoint startx="165" starty="340"/>
+           <endpoint endx="165" endy="194"/>
+          </linepath>
+          <floatingtext linecolor="#ff0000" usesdiagramfillcolor="1" linewidth="0" textcolor="none" usesdiagramusefillcolor="1" x="125" showstereotype="1" y="255" text="inherits" font="Sans Serif,9,-1,0,50,0,0,0,0,0" localid="u79787693730" pretext="" role="703" width="66" isinstance="0" posttext="" usefillcolor="1" fillcolor="none" xmi.id="u14daf971231" height="19"/>
+         </assocwidget>
+         <assocwidget indexa="1" indexb="1" usesdiagramusefillcolor="0" widgetaid="ue2e95a81f56" usesdiagramfillcolor="0" fillcolor="#ffff00" linecolor="#ff0000" seqnum="" totalcounta="2" xmi.id="u3fdd328c2f2" widgetbid="u99ba8a4c1ab" totalcountb="2" type="503" textcolor="#000000" usefillcolor="1" linewidth="0" font="Sans Serif,9,-1,0,50,0,0,0,0,0">
+          <linepath layout="Polyline">
+           <startpoint startx="270" starty="416"/>
+           <endpoint endx="420" endy="407"/>
+          </linepath>
+          <floatingtext linecolor="#ff0000" usesdiagramfillcolor="1" linewidth="0" textcolor="none" usesdiagramusefillcolor="1" x="305" showstereotype="1" y="399" text="books" font="Sans Serif,9,-1,0,50,0,0,0,0,0" localid="uc759d2e1815" pretext="" role="703" width="50" isinstance="0" posttext="" usefillcolor="1" fillcolor="none" xmi.id="u6c17b55d3c1" height="19"/>
+         </assocwidget>
+         <assocwidget indexa="1" indexb="1" usesdiagramusefillcolor="0" widgetaid="u216d2035d38" usesdiagramfillcolor="0" fillcolor="#ffff00" linecolor="#ff0000" seqnum="" totalcounta="2" xmi.id="u5d84c9ffd57" widgetbid="u25479a63357" totalcountb="2" type="510" textcolor="#000000" usefillcolor="1" linewidth="0" font="Sans Serif,9,-1,0,50,0,0,0,0,0">
+          <linepath layout="Polyline">
+           <startpoint startx="885" starty="474"/>
+           <endpoint endx="885" endy="620"/>
+          </linepath>
+          <floatingtext linecolor="#ff0000" usesdiagramfillcolor="1" linewidth="0" textcolor="none" usesdiagramusefillcolor="1" x="845" showstereotype="1" y="535" text="consistsOf" font="Sans Serif,9,-1,0,50,0,0,0,0,0" localid="uaff7a8635bf" pretext="" role="703" width="80" isinstance="0" posttext="" usefillcolor="1" fillcolor="none" xmi.id="ub7466d46567" height="19"/>
+         </assocwidget>
+         <assocwidget indexa="1" indexb="1" usesdiagramusefillcolor="0" widgetaid="u79657195042" usesdiagramfillcolor="0" fillcolor="#ffff00" linecolor="#ff0000" seqnum="" totalcounta="2" xmi.id="u2891c3acc76" widgetbid="u216d2035d38" totalcountb="2" type="501" textcolor="#000000" usefillcolor="1" linewidth="0" font="Sans Serif,9,-1,0,50,0,0,0,0,0">
+          <linepath layout="Polyline">
+           <startpoint startx="1140" starty="416"/>
+           <endpoint endx="990" endy="407"/>
+          </linepath>
+          <floatingtext linecolor="#ff0000" usesdiagramfillcolor="1" linewidth="0" textcolor="none" usesdiagramusefillcolor="1" x="1025" showstereotype="1" y="399" text="schedules" font="Sans Serif,9,-1,0,50,0,0,0,0,0" localid="u6080a128702" pretext="" role="703" width="73" isinstance="0" posttext="" usefillcolor="1" fillcolor="none" xmi.id="uc22a096d935" height="19"/>
+         </assocwidget>
+         <assocwidget indexa="1" indexb="1" usesdiagramusefillcolor="0" widgetaid="ucea8f7334ed" usesdiagramfillcolor="0" fillcolor="#ffff00" linecolor="#ff0000" seqnum="" totalcounta="2" xmi.id="ueda0f70252a" widgetbid="u79657195042" totalcountb="2" type="509" textcolor="#000000" usefillcolor="1" linewidth="0" font="Sans Serif,9,-1,0,50,0,0,0,0,0">
+          <linepath layout="Polyline">
+           <startpoint startx="992" starty="127"/>
+           <endpoint endx="1140" endy="416"/>
+          </linepath>
+          <floatingtext linecolor="#ff0000" usesdiagramfillcolor="1" linewidth="0" textcolor="none" usesdiagramusefillcolor="1" x="1026" showstereotype="1" y="259" text="queries" font="Sans Serif,9,-1,0,50,0,0,0,0,0" localid="u20f7a1384f1" pretext="" role="703" width="59" isinstance="0" posttext="" usefillcolor="1" fillcolor="none" xmi.id="u205f2029e2f" height="19"/>
+         </assocwidget>
+         <assocwidget indexa="1" indexb="1" usesdiagramusefillcolor="0" widgetaid="u79657195042" usesdiagramfillcolor="0" fillcolor="#ffff00" linecolor="#ff0000" seqnum="" totalcounta="2" xmi.id="ud773523bbe5" widgetbid="u99ba8a4c1ab" totalcountb="2" type="502" textcolor="#000000" usefillcolor="1" linewidth="0" font="Sans Serif,9,-1,0,50,0,0,0,0,0">
+          <linepath layout="Polyline">
+           <startpoint startx="1140" starty="416"/>
+           <endpoint endx="630" endy="407"/>
+          </linepath>
+          <floatingtext linecolor="#ff0000" usesdiagramfillcolor="1" linewidth="0" textcolor="none" usesdiagramusefillcolor="1" x="845" showstereotype="1" y="399" text="&lt;&lt;issues&gt;&gt;" font="Sans Serif,9,-1,0,50,0,0,0,0,0" localid="u4e2e1894ca6" pretext="" role="703" width="80" isinstance="0" posttext="" usefillcolor="1" fillcolor="none" xmi.id="u6c9fc998aa3" height="19"/>
+         </assocwidget>
+         <assocwidget indexa="1" indexb="1" usesdiagramusefillcolor="0" widgetaid="u99ba8a4c1ab" usesdiagramfillcolor="0" fillcolor="#ffff00" linecolor="#ff0000" seqnum="" totalcounta="2" xmi.id="uea88c3f8d04" widgetbid="ube0e073d413" totalcountb="2" type="511" textcolor="#000000" usefillcolor="1" linewidth="0" font="Sans Serif,9,-1,0,50,0,0,0,0,0">
+          <linepath layout="Polyline">
+           <startpoint startx="525" starty="474"/>
+           <endpoint endx="536" endy="620"/>
+          </linepath>
+          <floatingtext linecolor="#ff0000" usesdiagramfillcolor="1" linewidth="0" textcolor="none" usesdiagramusefillcolor="1" x="490" showstereotype="1" y="535" text="&lt;&lt;implements&gt;&gt;" font="Sans Serif,9,-1,0,50,0,0,0,0,0" localid="u80706eb857f" pretext="" role="703" width="108" isinstance="0" posttext="" usefillcolor="1" fillcolor="none" xmi.id="ua19309da0e7" height="19"/>
+         </assocwidget>
+         <assocwidget indexa="1" indexb="1" usesdiagramusefillcolor="0" widgetaid="u99ba8a4c1ab" usesdiagramfillcolor="0" fillcolor="#ffff00" linecolor="#ff0000" seqnum="" totalcounta="2" xmi.id="ufcedaf2e8fe" widgetbid="u216d2035d38" totalcountb="2" type="503" textcolor="#000000" usefillcolor="1" linewidth="0" font="Sans Serif,9,-1,0,50,0,0,0,0,0">
+          <linepath layout="Polyline">
+           <startpoint startx="630" starty="407"/>
+           <endpoint endx="780" endy="407"/>
+          </linepath>
+          <floatingtext linecolor="#ff0000" usesdiagramfillcolor="1" linewidth="0" textcolor="none" usesdiagramusefillcolor="1" x="665" showstereotype="1" y="395" text="forTrain" font="Sans Serif,9,-1,0,50,0,0,0,0,0" localid="u9dd48c775ca" pretext="" role="703" width="66" isinstance="0" posttext="" usefillcolor="1" fillcolor="none" xmi.id="u3eae9f33680" height="19"/>
+         </assocwidget>
+        </associations>
+       </diagram>
+       <diagram showopsig="1" linecolor="#ff0000" snapx="25" showattribassocs="1" snapy="25" linewidth="0" showattsig="1" textcolor="#000000" isopen="1" showpackage="1" showpubliconly="0" showstereotype="1" name="EXP06_activity diagram" font="Sans Serif,9,-1,0,50,0,0,0,0,0" canvasheight="1100" canvaswidth="900" localid="-1" snapcsgrid="0" showgrid="0" showops="1" griddotcolor="#d3d3d3" backgroundcolor="#ffffff" usefillcolor="1" fillcolor="#ffff00" zoom="100" xmi.id="u42554c5dd7a" documentation="" showscope="1" snapgrid="0" showatts="1" type="6">
+        <widgets>
+         <activitywidget linecolor="#ff0000" usesdiagramfillcolor="0" linewidth="0" textcolor="#000000" usesdiagramusefillcolor="0" x="320" showstereotype="1" y="40" font="Sans Serif,9,-1,0,50,0,0,0,0,0" localid="u31fb60195cf" width="18" isinstance="0" usefillcolor="1" fillcolor="#ffff00" activityname="" xmi.id="ua031acf859b" postcondition="" documentation="" activitytype="0" height="18" precondition=""/>
+         <activitywidget linecolor="#ff0000" usesdiagramfillcolor="0" linewidth="0" textcolor="#000000" usesdiagramusefillcolor="0" x="215" showstereotype="1" y="110" font="Sans Serif,9,-1,0,50,0,0,0,0,0" localid="u933cfdeac22" width="254" isinstance="0" usefillcolor="1" fillcolor="#ffff00" activityname="Login &amp; Verify Username/Password" xmi.id="u4508b067378" postcondition="" documentation="" activitytype="1" height="34" precondition=""/>
+         <activitywidget linecolor="#ff0000" usesdiagramfillcolor="0" linewidth="0" textcolor="#000000" usesdiagramusefillcolor="0" x="200" showstereotype="1" y="190" font="Sans Serif,9,-1,0,50,0,0,0,0,0" localid="u695cc7309f0" width="282" isinstance="0" usefillcolor="1" fillcolor="#ffff00" activityname="Enter Train Number &amp; Number of Seats" xmi.id="u64241c4302a" postcondition="" documentation="" activitytype="1" height="34" precondition=""/>
+         <activitywidget linecolor="#ff0000" usesdiagramfillcolor="0" linewidth="0" textcolor="#000000" usesdiagramusefillcolor="0" x="240" showstereotype="1" y="270" font="Sans Serif,9,-1,0,50,0,0,0,0,0" localid="u1d54f0f94d5" width="191" isinstance="0" usefillcolor="1" fillcolor="#ffff00" activityname="Check Seat Availability" xmi.id="u31140630ef5" postcondition="" documentation="" activitytype="1" height="34" precondition=""/>
+         <activitywidget linecolor="#ff0000" usesdiagramfillcolor="0" linewidth="0" textcolor="#000000" usesdiagramusefillcolor="0" x="315" showstereotype="1" y="355" font="Sans Serif,9,-1,0,50,0,0,0,0,0" localid="u7d921a28c88" width="28" isinstance="0" usefillcolor="1" fillcolor="#ffff00" activityname="" xmi.id="uf11b09fbf49" postcondition="" documentation="" activitytype="4" height="28" precondition=""/>
+         <activitywidget linecolor="#ff0000" usesdiagramfillcolor="0" linewidth="0" textcolor="#000000" usesdiagramusefillcolor="0" x="110" showstereotype="1" y="445" font="Sans Serif,9,-1,0,50,0,0,0,0,0" localid="uf099e38114b" width="191" isinstance="0" usefillcolor="1" fillcolor="#ffff00" activityname="Pay Fare &amp; Confirm Seat" xmi.id="u2498802db15" postcondition="" documentation="" activitytype="1" height="34" precondition=""/>
+         <activitywidget linecolor="#ff0000" usesdiagramfillcolor="0" linewidth="0" textcolor="#000000" usesdiagramusefillcolor="0" x="440" showstereotype="1" y="445" font="Sans Serif,9,-1,0,50,0,0,0,0,0" localid="ub6b644eb794" width="268" isinstance="0" usefillcolor="1" fillcolor="#ffff00" activityname="Display Seats Unavailable / Cancel" xmi.id="u78a9afdd073" postcondition="" documentation="" activitytype="1" height="34" precondition=""/>
+         <activitywidget linecolor="#ff0000" usesdiagramfillcolor="0" linewidth="0" textcolor="#000000" usesdiagramusefillcolor="0" x="95" showstereotype="1" y="535" font="Sans Serif,9,-1,0,50,0,0,0,0,0" localid="uf77a5620d15" width="233" isinstance="0" usefillcolor="1" fillcolor="#ffff00" activityname="Accept &amp; Issue E-Ticket (PNR)" xmi.id="u78bc8482f38" postcondition="" documentation="" activitytype="1" height="34" precondition=""/>
+         <activitywidget linecolor="#ff0000" usesdiagramfillcolor="0" linewidth="0" textcolor="#000000" usesdiagramusefillcolor="0" x="180" showstereotype="1" y="625" font="Sans Serif,9,-1,0,50,0,0,0,0,0" localid="u527abb31eb0" width="18" isinstance="0" usefillcolor="1" fillcolor="#ffff00" activityname="" xmi.id="uc8aa3a244c1" postcondition="" documentation="" activitytype="2" height="18" precondition=""/>
+         <activitywidget linecolor="#ff0000" usesdiagramfillcolor="0" linewidth="0" textcolor="#000000" usesdiagramusefillcolor="0" x="530" showstereotype="1" y="545" font="Sans Serif,9,-1,0,50,0,0,0,0,0" localid="ue157c268422" width="18" isinstance="0" usefillcolor="1" fillcolor="#ffff00" activityname="" xmi.id="u695b74aea36" postcondition="" documentation="" activitytype="2" height="18" precondition=""/>
+        </widgets>
+        <messages/>
+        <associations>
+         <assocwidget roleBdoc="" linecolor="#ff0000" indexa="1" usesdiagramfillcolor="0" widgetbid="u4508b067378" indexb="1" linewidth="0" seqnum="" textcolor="none" usesdiagramusefillcolor="0" totalcounta="2" totalcountb="2" roleAdoc="" widgetaid="ua031acf859b" font="Sans Serif,9,-1,0,50,0,0,0,0,0" visibilityA="0" visibilityB="0" usefillcolor="1" fillcolor="#ffff00" changeabilityA="900" changeabilityB="900" documentation="" type="515">
+          <linepath layout="Polyline">
+           <startpoint startx="329" starty="58"/>
+           <endpoint endx="342" endy="110"/>
+          </linepath>
+         </assocwidget>
+         <assocwidget roleBdoc="" linecolor="#ff0000" indexa="1" usesdiagramfillcolor="0" widgetbid="u64241c4302a" indexb="1" linewidth="0" seqnum="" textcolor="none" usesdiagramusefillcolor="0" totalcounta="2" totalcountb="2" roleAdoc="" widgetaid="u4508b067378" font="Sans Serif,9,-1,0,50,0,0,0,0,0" visibilityA="0" visibilityB="0" usefillcolor="1" fillcolor="#ffff00" changeabilityA="900" changeabilityB="900" documentation="" type="515">
+          <linepath layout="Polyline">
+           <startpoint startx="342" starty="144"/>
+           <endpoint endx="341" endy="190"/>
+          </linepath>
+         </assocwidget>
+         <assocwidget roleBdoc="" linecolor="#ff0000" indexa="1" usesdiagramfillcolor="0" widgetbid="u31140630ef5" indexb="1" linewidth="0" seqnum="" textcolor="none" usesdiagramusefillcolor="0" totalcounta="2" totalcountb="2" roleAdoc="" widgetaid="u64241c4302a" font="Sans Serif,9,-1,0,50,0,0,0,0,0" visibilityA="0" visibilityB="0" usefillcolor="1" fillcolor="#ffff00" changeabilityA="900" changeabilityB="900" documentation="" type="515">
+          <linepath layout="Polyline">
+           <startpoint startx="341" starty="224"/>
+           <endpoint endx="335" endy="270"/>
+          </linepath>
+         </assocwidget>
+         <assocwidget roleBdoc="" linecolor="#ff0000" indexa="1" usesdiagramfillcolor="0" widgetbid="uf11b09fbf49" indexb="1" linewidth="0" seqnum="" textcolor="none" usesdiagramusefillcolor="0" totalcounta="2" totalcountb="2" roleAdoc="" widgetaid="u31140630ef5" font="Sans Serif,9,-1,0,50,0,0,0,0,0" visibilityA="0" visibilityB="0" usefillcolor="1" fillcolor="#ffff00" changeabilityA="900" changeabilityB="900" documentation="" type="515">
+          <linepath layout="Polyline">
+           <startpoint startx="335" starty="304"/>
+           <endpoint endx="329" endy="355"/>
+          </linepath>
+         </assocwidget>
+         <assocwidget roleBdoc="" linecolor="#ff0000" indexa="1" usesdiagramfillcolor="0" widgetbid="u2498802db15" indexb="1" linewidth="0" seqnum="" textcolor="none" usesdiagramusefillcolor="0" totalcounta="2" totalcountb="2" roleAdoc="" widgetaid="uf11b09fbf49" font="Sans Serif,9,-1,0,50,0,0,0,0,0" visibilityA="0" visibilityB="0" usefillcolor="1" fillcolor="#ffff00" changeabilityA="900" changeabilityB="900" documentation="" type="515">
+          <linepath layout="Polyline">
+           <startpoint startx="315" starty="369"/>
+           <endpoint endx="301" endy="462"/>
+          </linepath>
+          <floatingtext linecolor="#ff0000" usesdiagramfillcolor="1" linewidth="0" textcolor="none" usesdiagramusefillcolor="1" x="283" showstereotype="1" y="405" text="[seats available]" font="Sans Serif,9,-1,0,50,0,0,0,0,0" localid="u352074a36d1" pretext="" role="703" width="131" isinstance="0" posttext="" usefillcolor="1" fillcolor="none" xmi.id="u172b50a66b1" height="19"/>
+         </assocwidget>
+         <assocwidget roleBdoc="" linecolor="#ff0000" indexa="1" usesdiagramfillcolor="0" widgetbid="u78a9afdd073" indexb="1" linewidth="0" seqnum="" textcolor="none" usesdiagramusefillcolor="0" totalcounta="2" totalcountb="2" roleAdoc="" widgetaid="uf11b09fbf49" font="Sans Serif,9,-1,0,50,0,0,0,0,0" visibilityA="0" visibilityB="0" usefillcolor="1" fillcolor="#ffff00" changeabilityA="900" changeabilityB="900" documentation="" type="515">
+          <linepath layout="Polyline">
+           <startpoint startx="343" starty="369"/>
+           <endpoint endx="440" endy="462"/>
+          </linepath>
+          <floatingtext linecolor="#ff0000" usesdiagramfillcolor="1" linewidth="0" textcolor="none" usesdiagramusefillcolor="1" x="366" showstereotype="1" y="405" text="[seats full]" font="Sans Serif,9,-1,0,50,0,0,0,0,0" localid="u9ff16a609fa" pretext="" role="703" width="96" isinstance="0" posttext="" usefillcolor="1" fillcolor="none" xmi.id="u320b59a76b0" height="19"/>
+         </assocwidget>
+         <assocwidget roleBdoc="" linecolor="#ff0000" indexa="1" usesdiagramfillcolor="0" widgetbid="u78bc8482f38" indexb="1" linewidth="0" seqnum="" textcolor="none" usesdiagramusefillcolor="0" totalcounta="2" totalcountb="2" roleAdoc="" widgetaid="u2498802db15" font="Sans Serif,9,-1,0,50,0,0,0,0,0" visibilityA="0" visibilityB="0" usefillcolor="1" fillcolor="#ffff00" changeabilityA="900" changeabilityB="900" documentation="" type="515">
+          <linepath layout="Polyline">
+           <startpoint startx="205" starty="479"/>
+           <endpoint endx="211" endy="535"/>
+          </linepath>
+         </assocwidget>
+         <assocwidget roleBdoc="" linecolor="#ff0000" indexa="1" usesdiagramfillcolor="0" widgetbid="uc8aa3a244c1" indexb="1" linewidth="0" seqnum="" textcolor="none" usesdiagramusefillcolor="0" totalcounta="2" totalcountb="2" roleAdoc="" widgetaid="u78bc8482f38" font="Sans Serif,9,-1,0,50,0,0,0,0,0" visibilityA="0" visibilityB="0" usefillcolor="1" fillcolor="#ffff00" changeabilityA="900" changeabilityB="900" documentation="" type="515">
+          <linepath layout="Polyline">
+           <startpoint startx="211" starty="569"/>
+           <endpoint endx="189" endy="625"/>
+          </linepath>
+         </assocwidget>
+         <assocwidget roleBdoc="" linecolor="#ff0000" indexa="1" usesdiagramfillcolor="0" widgetbid="u695b74aea36" indexb="1" linewidth="0" seqnum="" textcolor="none" usesdiagramusefillcolor="0" totalcounta="2" totalcountb="2" roleAdoc="" widgetaid="u78a9afdd073" font="Sans Serif,9,-1,0,50,0,0,0,0,0" visibilityA="0" visibilityB="0" usefillcolor="1" fillcolor="#ffff00" changeabilityA="900" changeabilityB="900" documentation="" type="515">
+          <linepath layout="Polyline">
+           <startpoint startx="574" starty="479"/>
+           <endpoint endx="539" endy="545"/>
+          </linepath>
+         </assocwidget>
+        </associations>
+       </diagram>
+       <diagram showopsig="1" linecolor="#ff0000" snapx="25" showattribassocs="1" snapy="25" linewidth="0" showattsig="1" textcolor="#000000" isopen="1" showpackage="1" showpubliconly="0" showstereotype="1" name="EXP06_sequence diagram" font="Sans Serif,9,-1,0,50,0,0,0,0,0" canvasheight="800" canvaswidth="1350" localid="-1" snapcsgrid="0" showgrid="0" showops="1" griddotcolor="#d3d3d3" backgroundcolor="#ffffff" autoincrementsequence="1" usefillcolor="1" fillcolor="#ffff00" zoom="100" xmi.id="u7d26b885d5c" documentation="" showscope="1" snapgrid="0" showatts="1" type="3">
+        <widgets>
+         <objectwidget linecolor="#ff0000" usesdiagramfillcolor="1" linewidth="0" textcolor="#000000" usesdiagramusefillcolor="1" x="60" decon="0" showstereotype="1" y="80" font="Sans Serif,9,-1,0,50,0,0,0,0,0" localid="ud7babe23e6b" width="120" isinstance="0" multipleinstance="0" usefillcolor="1" fillcolor="none" xmi.id="ue2e95a81f56" height="32" drawasactor="0"/>
+         <objectwidget linecolor="#ff0000" usesdiagramfillcolor="1" linewidth="0" textcolor="#000000" usesdiagramusefillcolor="1" x="300" decon="0" showstereotype="1" y="80" font="Sans Serif,9,-1,0,50,0,0,0,0,0" localid="ufacef9efc67" width="131" isinstance="0" multipleinstance="0" usefillcolor="1" fillcolor="none" xmi.id="ucea8f7334ed" height="32" drawasactor="0"/>
+         <objectwidget linecolor="#ff0000" usesdiagramfillcolor="1" linewidth="0" textcolor="#000000" usesdiagramusefillcolor="1" x="540" decon="0" showstereotype="1" y="80" font="Sans Serif,9,-1,0,50,0,0,0,0,0" localid="u8987124c737" width="194" isinstance="0" multipleinstance="0" usefillcolor="1" fillcolor="none" xmi.id="u79657195042" height="32" drawasactor="0"/>
+         <objectwidget linecolor="#ff0000" usesdiagramfillcolor="1" linewidth="0" textcolor="#000000" usesdiagramusefillcolor="1" x="780" decon="0" showstereotype="1" y="80" font="Sans Serif,9,-1,0,50,0,0,0,0,0" localid="u17365136770" width="120" isinstance="0" multipleinstance="0" usefillcolor="1" fillcolor="none" xmi.id="u216d2035d38" height="32" drawasactor="0"/>
+         <objectwidget linecolor="#ff0000" usesdiagramfillcolor="1" linewidth="0" textcolor="#000000" usesdiagramusefillcolor="1" x="1020" decon="0" showstereotype="1" y="80" font="Sans Serif,9,-1,0,50,0,0,0,0,0" localid="u1cb77861e36" width="120" isinstance="0" multipleinstance="0" usefillcolor="1" fillcolor="none" xmi.id="u99ba8a4c1ab" height="32" drawasactor="0"/>
+         <preconditionwidget linecolor="#ff0000" usesdiagramfillcolor="0" linewidth="0" textcolor="#000000" usesdiagramusefillcolor="0" preconditionname="if seats available" x="292" showstereotype="1" y="465" widgetaid="ufacef9efc67" font="Sans Serif,9,-1,0,50,0,0,0,0,0" localid="u4ec4dc96ee1" width="146" isinstance="0" usefillcolor="1" fillcolor="#ffff00" xmi.id="ua5cd69ff7b2" documentation="" height="30"/>
+         <preconditionwidget linecolor="#ff0000" usesdiagramfillcolor="0" linewidth="0" textcolor="#000000" usesdiagramusefillcolor="0" preconditionname="if seats unavailable" x="285" showstereotype="1" y="545" widgetaid="ufacef9efc67" font="Sans Serif,9,-1,0,50,0,0,0,0,0" localid="u3a32390eea4" width="160" isinstance="0" usefillcolor="1" fillcolor="#ffff00" xmi.id="u7b783b29cce" documentation="" height="30"/>
+        </widgets>
+        <messages>
+         <messagewidget linecolor="#ff0000" usesdiagramfillcolor="1" widgetbid="ufacef9efc67" textid="u1b8984a9a16" operation="login(username, password)" linewidth="0" seqnum="1" textcolor="none" usesdiagramusefillcolor="1" x="120" showstereotype="1" y="155" widgetaid="ud7babe23e6b" font="MS Shell Dlg 2,8.25,-1,5,50,0,0,0,0,0" localid="u2413ee830a7" width="245" isinstance="0" usefillcolor="1" fillcolor="none" xmi.id="u1adfb761df0" height="8" sequencemessagetype="1001">
+          <floatingtext linecolor="#ff0000" usesdiagramfillcolor="1" linewidth="0" textcolor="none" usesdiagramusefillcolor="1" x="145" showstereotype="1" y="138" text="login(username, password)" font="MS Shell Dlg 2,8.25,-1,5,50,0,0,0,0,0" localid="u5623e9c6164" pretext="" role="704" width="195" isinstance="0" posttext="" usefillcolor="1" fillcolor="none" xmi.id="u1b8984a9a16" height="17"/>
+         </messagewidget>
+         <messagewidget linecolor="#ff0000" usesdiagramfillcolor="1" widgetbid="ufacef9efc67" textid="u040e9a7276c" operation="enterTrainAndSeats()" linewidth="0" seqnum="2" textcolor="none" usesdiagramusefillcolor="1" x="120" showstereotype="1" y="207" widgetaid="ud7babe23e6b" font="MS Shell Dlg 2,8.25,-1,5,50,0,0,0,0,0" localid="u2cf07e34238" width="245" isinstance="0" usefillcolor="1" fillcolor="none" xmi.id="u1a14a41368c" height="8" sequencemessagetype="1001">
+          <floatingtext linecolor="#ff0000" usesdiagramfillcolor="1" linewidth="0" textcolor="none" usesdiagramusefillcolor="1" x="162" showstereotype="1" y="190" text="enterTrainAndSeats()" font="MS Shell Dlg 2,8.25,-1,5,50,0,0,0,0,0" localid="uf044045d071" pretext="" role="704" width="160" isinstance="0" posttext="" usefillcolor="1" fillcolor="none" xmi.id="u040e9a7276c" height="17"/>
+         </messagewidget>
+         <messagewidget linecolor="#ff0000" usesdiagramfillcolor="1" widgetbid="u8987124c737" textid="u28a9efd4c00" operation="checkAvailability()" linewidth="0" seqnum="3" textcolor="none" usesdiagramusefillcolor="1" x="365" showstereotype="1" y="259" widgetaid="ufacef9efc67" font="MS Shell Dlg 2,8.25,-1,5,50,0,0,0,0,0" localid="ufc0306bbefe" width="272" isinstance="0" usefillcolor="1" fillcolor="none" xmi.id="u971dfbf216c" height="8" sequencemessagetype="1001">
+          <floatingtext linecolor="#ff0000" usesdiagramfillcolor="1" linewidth="0" textcolor="none" usesdiagramusefillcolor="1" x="424" showstereotype="1" y="242" text="checkAvailability()" font="MS Shell Dlg 2,8.25,-1,5,50,0,0,0,0,0" localid="u5f7dcc793f1" pretext="" role="704" width="153" isinstance="0" posttext="" usefillcolor="1" fillcolor="none" xmi.id="u28a9efd4c00" height="17"/>
+         </messagewidget>
+         <messagewidget linecolor="#ff0000" usesdiagramfillcolor="1" widgetbid="u17365136770" textid="uc32bd4a2864" operation="getSeatCount()" linewidth="0" seqnum="4" textcolor="none" usesdiagramusefillcolor="1" x="637" showstereotype="1" y="311" widgetaid="u8987124c737" font="MS Shell Dlg 2,8.25,-1,5,50,0,0,0,0,0" localid="ud8ed01ec9e1" width="203" isinstance="0" usefillcolor="1" fillcolor="none" xmi.id="uc272b45c1af" height="8" sequencemessagetype="1001">
+          <floatingtext linecolor="#ff0000" usesdiagramfillcolor="1" linewidth="0" textcolor="none" usesdiagramusefillcolor="1" x="679" showstereotype="1" y="294" text="getSeatCount()" font="MS Shell Dlg 2,8.25,-1,5,50,0,0,0,0,0" localid="ub4222fa1486" pretext="" role="704" width="118" isinstance="0" posttext="" usefillcolor="1" fillcolor="none" xmi.id="uc32bd4a2864" height="17"/>
+         </messagewidget>
+         <messagewidget linecolor="#ff0000" usesdiagramfillcolor="1" widgetbid="u8987124c737" textid="u5515462bbd7" operation="availableSeats()" linewidth="0" seqnum="5" textcolor="none" usesdiagramusefillcolor="1" x="637" showstereotype="1" y="363" widgetaid="u17365136770" font="MS Shell Dlg 2,8.25,-1,5,50,0,0,0,0,0" localid="uf9a5507b187" width="203" isinstance="0" usefillcolor="1" fillcolor="none" xmi.id="u944b49384bc" height="8" sequencemessagetype="1001">
+          <floatingtext linecolor="#ff0000" usesdiagramfillcolor="1" linewidth="0" textcolor="none" usesdiagramusefillcolor="1" x="672" showstereotype="1" y="346" text="availableSeats()" font="MS Shell Dlg 2,8.25,-1,5,50,0,0,0,0,0" localid="ubebacf9c120" pretext="" role="704" width="132" isinstance="0" posttext="" usefillcolor="1" fillcolor="none" xmi.id="u5515462bbd7" height="17"/>
+         </messagewidget>
+         <messagewidget linecolor="#ff0000" usesdiagramfillcolor="1" widgetbid="ufacef9efc67" textid="u0004842a3d5" operation="confirmAndPayFare()" linewidth="0" seqnum="6" textcolor="none" usesdiagramusefillcolor="1" x="120" showstereotype="1" y="415" widgetaid="ud7babe23e6b" font="MS Shell Dlg 2,8.25,-1,5,50,0,0,0,0,0" localid="u86b065dbb6c" width="245" isinstance="0" usefillcolor="1" fillcolor="none" xmi.id="u89deb5b25b7" height="8" sequencemessagetype="1001">
+          <floatingtext linecolor="#ff0000" usesdiagramfillcolor="1" linewidth="0" textcolor="none" usesdiagramusefillcolor="1" x="166" showstereotype="1" y="398" text="confirmAndPayFare()" font="MS Shell Dlg 2,8.25,-1,5,50,0,0,0,0,0" localid="u59d1f6a9054" pretext="" role="704" width="153" isinstance="0" posttext="" usefillcolor="1" fillcolor="none" xmi.id="u0004842a3d5" height="17"/>
+         </messagewidget>
+         <messagewidget linecolor="#ff0000" usesdiagramfillcolor="1" widgetbid="u1cb77861e36" textid="u7286805281d" operation="generatePNRTicket()" linewidth="0" seqnum="7" textcolor="none" usesdiagramusefillcolor="1" x="637" showstereotype="1" y="467" widgetaid="u8987124c737" font="MS Shell Dlg 2,8.25,-1,5,50,0,0,0,0,0" localid="u844eaf40b2a" width="443" isinstance="0" usefillcolor="1" fillcolor="none" xmi.id="u88cfc60e874" height="8" sequencemessagetype="1001">
+          <floatingtext linecolor="#ff0000" usesdiagramfillcolor="1" linewidth="0" textcolor="none" usesdiagramusefillcolor="1" x="782" showstereotype="1" y="450" text="generatePNRTicket()" font="MS Shell Dlg 2,8.25,-1,5,50,0,0,0,0,0" localid="u400befb3e93" pretext="" role="704" width="153" isinstance="0" posttext="" usefillcolor="1" fillcolor="none" xmi.id="u7286805281d" height="17"/>
+         </messagewidget>
+         <messagewidget linecolor="#ff0000" usesdiagramfillcolor="1" widgetbid="ud7babe23e6b" textid="ud305e605c64" operation="deliverETicket()" linewidth="0" seqnum="8" textcolor="none" usesdiagramusefillcolor="1" x="120" showstereotype="1" y="519" widgetaid="ufacef9efc67" font="MS Shell Dlg 2,8.25,-1,5,50,0,0,0,0,0" localid="u4822df14e0d" width="245" isinstance="0" usefillcolor="1" fillcolor="none" xmi.id="u443974dbf77" height="8" sequencemessagetype="1001">
+          <floatingtext linecolor="#ff0000" usesdiagramfillcolor="1" linewidth="0" textcolor="none" usesdiagramusefillcolor="1" x="176" showstereotype="1" y="502" text="deliverETicket()" font="MS Shell Dlg 2,8.25,-1,5,50,0,0,0,0,0" localid="u141592fa0a4" pretext="" role="704" width="132" isinstance="0" posttext="" usefillcolor="1" fillcolor="none" xmi.id="ud305e605c64" height="17"/>
+         </messagewidget>
+         <messagewidget linecolor="#ff0000" usesdiagramfillcolor="1" widgetbid="ud7babe23e6b" textid="u9c2f1ad406b" operation="notifyWaitlistOrCancel()" linewidth="0" seqnum="9" textcolor="none" usesdiagramusefillcolor="1" x="120" showstereotype="1" y="571" widgetaid="ufacef9efc67" font="MS Shell Dlg 2,8.25,-1,5,50,0,0,0,0,0" localid="u59c0e29ca38" width="245" isinstance="0" usefillcolor="1" fillcolor="none" xmi.id="u78119db77ca" height="8" sequencemessagetype="1001">
+          <floatingtext linecolor="#ff0000" usesdiagramfillcolor="1" linewidth="0" textcolor="none" usesdiagramusefillcolor="1" x="148" showstereotype="1" y="554" text="notifyWaitlistOrCancel()" font="MS Shell Dlg 2,8.25,-1,5,50,0,0,0,0,0" localid="udff1f639333" pretext="" role="704" width="188" isinstance="0" posttext="" usefillcolor="1" fillcolor="none" xmi.id="u9c2f1ad406b" height="17"/>
+         </messagewidget>
+        </messages>
+        <associations/>
+       </diagram>
+       <diagram showopsig="1" linecolor="#ff0000" snapx="25" showattribassocs="1" snapy="25" linewidth="0" showattsig="1" textcolor="#000000" isopen="1" showpackage="1" showpubliconly="0" showstereotype="1" name="EXP06_communication diagram" font="Sans Serif,9,-1,0,50,0,0,0,0,0" canvasheight="850" canvaswidth="1150" localid="-1" snapcsgrid="0" showgrid="0" showops="1" griddotcolor="#d3d3d3" backgroundcolor="#ffffff" autoincrementsequence="1" usefillcolor="1" fillcolor="#ffff00" zoom="100" xmi.id="u0458b3a934f" documentation="" showscope="1" snapgrid="0" showatts="1" type="4">
+        <widgets>
+         <objectwidget linecolor="#ff0000" usesdiagramfillcolor="1" linewidth="0" textcolor="#000000" usesdiagramusefillcolor="1" x="80" decon="0" showstereotype="1" y="120" font="Sans Serif,9,-1,0,50,0,0,0,0,0" localid="u3727cc551a2" width="130" isinstance="0" multipleinstance="0" usefillcolor="1" fillcolor="none" xmi.id="ue2e95a81f56" height="34" drawasactor="0"/>
+         <objectwidget linecolor="#ff0000" usesdiagramfillcolor="1" linewidth="0" textcolor="#000000" usesdiagramusefillcolor="1" x="440" decon="0" showstereotype="1" y="120" font="Sans Serif,9,-1,0,50,0,0,0,0,0" localid="u54009f12d24" width="135" isinstance="0" multipleinstance="0" usefillcolor="1" fillcolor="none" xmi.id="ucea8f7334ed" height="34" drawasactor="0"/>
+         <objectwidget linecolor="#ff0000" usesdiagramfillcolor="1" linewidth="0" textcolor="#000000" usesdiagramusefillcolor="1" x="800" decon="0" showstereotype="1" y="120" font="Sans Serif,9,-1,0,50,0,0,0,0,0" localid="u41f64e2d8ab" width="198" isinstance="0" multipleinstance="0" usefillcolor="1" fillcolor="none" xmi.id="u79657195042" height="34" drawasactor="0"/>
+         <objectwidget linecolor="#ff0000" usesdiagramfillcolor="1" linewidth="0" textcolor="#000000" usesdiagramusefillcolor="1" x="800" decon="0" showstereotype="1" y="380" font="Sans Serif,9,-1,0,50,0,0,0,0,0" localid="u8afdbd289a8" width="130" isinstance="0" multipleinstance="0" usefillcolor="1" fillcolor="none" xmi.id="u216d2035d38" height="34" drawasactor="0"/>
+         <objectwidget linecolor="#ff0000" usesdiagramfillcolor="1" linewidth="0" textcolor="#000000" usesdiagramusefillcolor="1" x="440" decon="0" showstereotype="1" y="380" font="Sans Serif,9,-1,0,50,0,0,0,0,0" localid="u26ce91e969f" width="130" isinstance="0" multipleinstance="0" usefillcolor="1" fillcolor="none" xmi.id="u25479a63357" height="34" drawasactor="0"/>
+         <objectwidget linecolor="#ff0000" usesdiagramfillcolor="1" linewidth="0" textcolor="#000000" usesdiagramusefillcolor="1" x="80" decon="0" showstereotype="1" y="380" font="Sans Serif,9,-1,0,50,0,0,0,0,0" localid="u2bc7a476516" width="130" isinstance="0" multipleinstance="0" usefillcolor="1" fillcolor="none" xmi.id="u99ba8a4c1ab" height="34" drawasactor="0"/>
+        </widgets>
+        <messages/>
+        <associations>
+         <assocwidget roleBdoc="" linecolor="#ff0000" indexa="1" usesdiagramfillcolor="0" widgetbid="u54009f12d24" indexb="1" linewidth="0" seqnum="1" textcolor="none" usesdiagramusefillcolor="0" totalcounta="2" totalcountb="2" roleAdoc="" widgetaid="u3727cc551a2" font="Sans Serif,9,-1,0,50,0,0,0,0,0" visibilityA="0" visibilityB="0" usefillcolor="1" fillcolor="#ffff00" changeabilityA="900" changeabilityB="900" documentation="" type="520">
+          <linepath layout="Polyline">
+           <startpoint startx="210" starty="137"/>
+           <endpoint endx="440" endy="137"/>
+          </linepath>
+          <floatingtext linecolor="#ff0000" usesdiagramfillcolor="1" linewidth="0" textcolor="none" usesdiagramusefillcolor="1" x="251" showstereotype="1" y="125" text="1: loginAndSearch()" font="MS Shell Dlg 2,8.25,-1,5,50,0,0,0,0,0" localid="u1f7b63b7949" pretext="" role="706" width="149" isinstance="0" posttext="" usefillcolor="1" fillcolor="none" xmi.id="u5abfe89ce06" height="17"/>
+         </assocwidget>
+         <assocwidget roleBdoc="" linecolor="#ff0000" indexa="1" usesdiagramfillcolor="0" widgetbid="u41f64e2d8ab" indexb="1" linewidth="0" seqnum="2" textcolor="none" usesdiagramusefillcolor="0" totalcounta="2" totalcountb="2" roleAdoc="" widgetaid="u54009f12d24" font="Sans Serif,9,-1,0,50,0,0,0,0,0" visibilityA="0" visibilityB="0" usefillcolor="1" fillcolor="#ffff00" changeabilityA="900" changeabilityB="900" documentation="" type="520">
+          <linepath layout="Polyline">
+           <startpoint startx="575" starty="137"/>
+           <endpoint endx="800" endy="137"/>
+          </linepath>
+          <floatingtext linecolor="#ff0000" usesdiagramfillcolor="1" linewidth="0" textcolor="none" usesdiagramusefillcolor="1" x="602" showstereotype="1" y="125" text="2: checkAvailability()" font="MS Shell Dlg 2,8.25,-1,5,50,0,0,0,0,0" localid="ue4e611dae0a" pretext="" role="706" width="170" isinstance="0" posttext="" usefillcolor="1" fillcolor="none" xmi.id="u893f916365b" height="17"/>
+         </assocwidget>
+         <assocwidget roleBdoc="" linecolor="#ff0000" indexa="1" usesdiagramfillcolor="0" widgetbid="u8afdbd289a8" indexb="1" linewidth="0" seqnum="3" textcolor="none" usesdiagramusefillcolor="0" totalcounta="2" totalcountb="2" roleAdoc="" widgetaid="u41f64e2d8ab" font="Sans Serif,9,-1,0,50,0,0,0,0,0" visibilityA="0" visibilityB="0" usefillcolor="1" fillcolor="#ffff00" changeabilityA="900" changeabilityB="900" documentation="" type="520">
+          <linepath layout="Polyline">
+           <startpoint startx="899" starty="154"/>
+           <endpoint endx="865" endy="380"/>
+          </linepath>
+          <floatingtext linecolor="#ff0000" usesdiagramfillcolor="1" linewidth="0" textcolor="none" usesdiagramusefillcolor="1" x="804" showstereotype="1" y="255" text="3: queryTrainSeats()" font="MS Shell Dlg 2,8.25,-1,5,50,0,0,0,0,0" localid="u95aeb65b930" pretext="" role="706" width="156" isinstance="0" posttext="" usefillcolor="1" fillcolor="none" xmi.id="u3a7f37b1dab" height="17"/>
+         </assocwidget>
+         <assocwidget roleBdoc="" linecolor="#ff0000" indexa="1" usesdiagramfillcolor="0" widgetbid="u26ce91e969f" indexb="1" linewidth="0" seqnum="4" textcolor="none" usesdiagramusefillcolor="0" totalcounta="2" totalcountb="2" roleAdoc="" widgetaid="u8afdbd289a8" font="Sans Serif,9,-1,0,50,0,0,0,0,0" visibilityA="0" visibilityB="0" usefillcolor="1" fillcolor="#ffff00" changeabilityA="900" changeabilityB="900" documentation="" type="520">
+          <linepath layout="Polyline">
+           <startpoint startx="800" starty="397"/>
+           <endpoint endx="570" endy="397"/>
+          </linepath>
+          <floatingtext linecolor="#ff0000" usesdiagramfillcolor="1" linewidth="0" textcolor="none" usesdiagramusefillcolor="1" x="614" showstereotype="1" y="385" text="4: allocateSeats()" font="MS Shell Dlg 2,8.25,-1,5,50,0,0,0,0,0" localid="u85c017d3df9" pretext="" role="706" width="142" isinstance="0" posttext="" usefillcolor="1" fillcolor="none" xmi.id="u664035d1b46" height="17"/>
+         </assocwidget>
+         <assocwidget roleBdoc="" linecolor="#ff0000" indexa="1" usesdiagramfillcolor="0" widgetbid="u2bc7a476516" indexb="1" linewidth="0" seqnum="5" textcolor="none" usesdiagramusefillcolor="0" totalcounta="2" totalcountb="2" roleAdoc="" widgetaid="u41f64e2d8ab" font="Sans Serif,9,-1,0,50,0,0,0,0,0" visibilityA="0" visibilityB="0" usefillcolor="1" fillcolor="#ffff00" changeabilityA="900" changeabilityB="900" documentation="" type="520">
+          <linepath layout="Polyline">
+           <startpoint startx="800" starty="137"/>
+           <endpoint endx="210" endy="397"/>
+          </linepath>
+          <floatingtext linecolor="#ff0000" usesdiagramfillcolor="1" linewidth="0" textcolor="none" usesdiagramusefillcolor="1" x="427" showstereotype="1" y="255" text="5: generateETicket()" font="MS Shell Dlg 2,8.25,-1,5,50,0,0,0,0,0" localid="u17f9a169ccc" pretext="" role="706" width="156" isinstance="0" posttext="" usefillcolor="1" fillcolor="none" xmi.id="u697031f9c97" height="17"/>
+         </assocwidget>
+         <assocwidget roleBdoc="" linecolor="#ff0000" indexa="1" usesdiagramfillcolor="0" widgetbid="u54009f12d24" indexb="1" linewidth="0" seqnum="6" textcolor="none" usesdiagramusefillcolor="0" totalcounta="2" totalcountb="2" roleAdoc="" widgetaid="u2bc7a476516" font="Sans Serif,9,-1,0,50,0,0,0,0,0" visibilityA="0" visibilityB="0" usefillcolor="1" fillcolor="#ffff00" changeabilityA="900" changeabilityB="900" documentation="" type="520">
+          <linepath layout="Polyline">
+           <startpoint startx="210" starty="397"/>
+           <endpoint endx="440" endy="137"/>
+          </linepath>
+          <floatingtext linecolor="#ff0000" usesdiagramfillcolor="1" linewidth="0" textcolor="none" usesdiagramusefillcolor="1" x="268" showstereotype="1" y="255" text="6: returnPNR()" font="MS Shell Dlg 2,8.25,-1,5,50,0,0,0,0,0" localid="u63f3a90898e" pretext="" role="706" width="114" isinstance="0" posttext="" usefillcolor="1" fillcolor="none" xmi.id="uec6f10fef83" height="17"/>
+         </assocwidget>
+         <assocwidget roleBdoc="" linecolor="#ff0000" indexa="1" usesdiagramfillcolor="0" widgetbid="u3727cc551a2" indexb="1" linewidth="0" seqnum="7" textcolor="none" usesdiagramusefillcolor="0" totalcounta="2" totalcountb="2" roleAdoc="" widgetaid="u54009f12d24" font="Sans Serif,9,-1,0,50,0,0,0,0,0" visibilityA="0" visibilityB="0" usefillcolor="1" fillcolor="#ffff00" changeabilityA="900" changeabilityB="900" documentation="" type="520">
+          <linepath layout="Polyline">
+           <startpoint startx="440" starty="137"/>
+           <endpoint endx="210" endy="137"/>
+          </linepath>
+          <floatingtext linecolor="#ff0000" usesdiagramfillcolor="1" linewidth="0" textcolor="none" usesdiagramusefillcolor="1" x="258" showstereotype="1" y="125" text="7: acceptTicket()" font="MS Shell Dlg 2,8.25,-1,5,50,0,0,0,0,0" localid="u046dd15175d" pretext="" role="706" width="135" isinstance="0" posttext="" usefillcolor="1" fillcolor="none" xmi.id="u7f05fbb7906" height="17"/>
+         </assocwidget>
+        </associations>
+       </diagram>
+       <diagram showopsig="1" linecolor="#ff0000" snapx="25" showattribassocs="1" snapy="25" linewidth="0" showattsig="1" textcolor="#000000" isopen="1" showpackage="1" showpubliconly="0" showstereotype="1" name="EXP06_state diagram" font="Sans Serif,9,-1,0,50,0,0,0,0,0" canvasheight="900" canvaswidth="850" localid="-1" snapcsgrid="0" showgrid="0" showops="1" griddotcolor="#d3d3d3" backgroundcolor="#ffffff" usefillcolor="1" fillcolor="#ffff00" zoom="100" xmi.id="u63c0b7215f2" documentation="" showscope="1" snapgrid="0" showatts="1" type="5">
+        <widgets>
+         <statewidget linecolor="#ff0000" usesdiagramfillcolor="0" linewidth="0" textcolor="#000000" usesdiagramusefillcolor="0" x="360" showstereotype="1" y="50" font="Sans Serif,9,-1,0,50,0,0,0,0,0" localid="u7b445051616" statename="State" statetype="0" width="30" isinstance="0" usefillcolor="1" fillcolor="#ffff00" xmi.id="u6ecd9f228dd" documentation="" height="30">
+          <Activities/>
+         </statewidget>
+         <statewidget linecolor="#ff0000" usesdiagramfillcolor="0" linewidth="0" textcolor="#000000" usesdiagramusefillcolor="0" x="320" showstereotype="1" y="130" font="Sans Serif,9,-1,0,50,0,0,0,0,0" localid="ua33e662649c" statename="Logged In" statetype="1" width="140" isinstance="0" usefillcolor="1" fillcolor="#ffff00" xmi.id="u509726e884d" documentation="" height="34">
+          <Activities/>
+         </statewidget>
+         <statewidget linecolor="#ff0000" usesdiagramfillcolor="0" linewidth="0" textcolor="#000000" usesdiagramusefillcolor="0" x="285" showstereotype="1" y="220" font="Sans Serif,9,-1,0,50,0,0,0,0,0" localid="uaca7b1cd342" statename="Searching Train &amp; Seats" statetype="1" width="191" isinstance="0" usefillcolor="1" fillcolor="#ffff00" xmi.id="ua9372f93081" documentation="" height="34">
+          <Activities/>
+         </statewidget>
+         <statewidget linecolor="#ff0000" usesdiagramfillcolor="0" linewidth="0" textcolor="#000000" usesdiagramusefillcolor="0" x="362" showstereotype="1" y="310" font="Sans Serif,9,-1,0,50,0,0,0,0,0" localid="udd70191ce55" statename="State" statetype="8" width="28" isinstance="0" usefillcolor="1" fillcolor="#ffff00" xmi.id="uad7db1ab733" documentation="" height="28">
+          <Activities/>
+         </statewidget>
+         <statewidget linecolor="#ff0000" usesdiagramfillcolor="0" linewidth="0" textcolor="#000000" usesdiagramusefillcolor="0" x="105" showstereotype="1" y="400" font="Sans Serif,9,-1,0,50,0,0,0,0,0" localid="uf043c969568" statename="Seat Held - Awaiting Payment" statetype="1" width="226" isinstance="0" usefillcolor="1" fillcolor="#ffff00" xmi.id="ue65c01e994f" documentation="" height="34">
+          <Activities/>
+         </statewidget>
+         <statewidget linecolor="#ff0000" usesdiagramfillcolor="0" linewidth="0" textcolor="#000000" usesdiagramusefillcolor="0" x="495" showstereotype="1" y="400" font="Sans Serif,9,-1,0,50,0,0,0,0,0" localid="u0f331b59541" statename="Booking Cancelled" statetype="1" width="149" isinstance="0" usefillcolor="1" fillcolor="#ffff00" xmi.id="uc612921c41c" documentation="" height="34">
+          <Activities/>
+         </statewidget>
+         <statewidget linecolor="#ff0000" usesdiagramfillcolor="0" linewidth="0" textcolor="#000000" usesdiagramusefillcolor="0" x="130" showstereotype="1" y="495" font="Sans Serif,9,-1,0,50,0,0,0,0,0" localid="ude7aa553a5c" statename="Ticket Confirmed" statetype="1" width="142" isinstance="0" usefillcolor="1" fillcolor="#ffff00" xmi.id="u5db47a754a6" documentation="" height="34">
+          <Activities/>
+         </statewidget>
+         <statewidget linecolor="#ff0000" usesdiagramfillcolor="0" linewidth="0" textcolor="#000000" usesdiagramusefillcolor="0" x="135" showstereotype="1" y="590" font="Sans Serif,9,-1,0,50,0,0,0,0,0" localid="ud30ea5d773a" statename="E-Ticket Issued" statetype="1" width="140" isinstance="0" usefillcolor="1" fillcolor="#ffff00" xmi.id="u39bce6703df" documentation="" height="34">
+          <Activities/>
+         </statewidget>
+         <statewidget linecolor="#ff0000" usesdiagramfillcolor="0" linewidth="0" textcolor="#000000" usesdiagramusefillcolor="0" x="190" showstereotype="1" y="685" font="Sans Serif,9,-1,0,50,0,0,0,0,0" localid="u8126a483dea" statename="State" statetype="2" width="30" isinstance="0" usefillcolor="1" fillcolor="#ffff00" xmi.id="udf7757380b8" documentation="" height="30">
+          <Activities/>
+         </statewidget>
+         <statewidget linecolor="#ff0000" usesdiagramfillcolor="0" linewidth="0" textcolor="#000000" usesdiagramusefillcolor="0" x="565" showstereotype="1" y="505" font="Sans Serif,9,-1,0,50,0,0,0,0,0" localid="u1ead8ffdb3d" statename="State" statetype="2" width="30" isinstance="0" usefillcolor="1" fillcolor="#ffff00" xmi.id="uf78999d557d" documentation="" height="30">
+          <Activities/>
+         </statewidget>
+         <boxwidget width="760" showstereotype="1" x="20" usesdiagramusefillcolor="0" y="20" usesdiagramfillcolor="0" isinstance="0" localid="u9bc23e3a391" fillcolor="#ffff00" height="820" linecolor="#000000" xmi.id="u49921537aa5" textcolor="#000000" usefillcolor="1" linewidth="0" font="Sans Serif,9,-1,0,50,0,0,0,0,0"/>
+        </widgets>
+        <messages/>
+        <associations>
+         <assocwidget roleBdoc="" linecolor="#ff0000" indexa="1" usesdiagramfillcolor="0" widgetbid="u509726e884d" indexb="1" linewidth="0" seqnum="" textcolor="#000000" usesdiagramusefillcolor="0" totalcounta="2" totalcountb="2" roleAdoc="" widgetaid="u6ecd9f228dd" font="Sans Serif,9,-1,0,50,0,0,0,0,0" visibilityA="0" visibilityB="0" usefillcolor="1" fillcolor="#ffff00" changeabilityA="900" changeabilityB="900" documentation="" type="514">
+          <linepath layout="Polyline">
+           <startpoint startx="375" starty="80"/>
+           <endpoint endx="390" endy="130"/>
+          </linepath>
+         </assocwidget>
+         <assocwidget roleBdoc="" linecolor="#ff0000" indexa="1" usesdiagramfillcolor="0" widgetbid="ua9372f93081" indexb="1" linewidth="0" seqnum="" textcolor="#000000" usesdiagramusefillcolor="0" totalcounta="2" totalcountb="2" roleAdoc="" widgetaid="u509726e884d" font="Sans Serif,9,-1,0,50,0,0,0,0,0" visibilityA="0" visibilityB="0" usefillcolor="1" fillcolor="#ffff00" changeabilityA="900" changeabilityB="900" documentation="" type="514">
+          <linepath layout="Polyline">
+           <startpoint startx="390" starty="164"/>
+           <endpoint endx="380" endy="220"/>
+          </linepath>
+          <floatingtext linecolor="#ff0000" usesdiagramfillcolor="1" linewidth="0" textcolor="none" usesdiagramusefillcolor="1" x="336" showstereotype="1" y="182" text="enterTrainNo" font="Sans Serif,9,-1,0,50,0,0,0,0,0" localid="ud90e929e91a" pretext="" role="703" width="98" isinstance="0" posttext="" usefillcolor="1" fillcolor="none" xmi.id="u8a4d78d7283" height="19"/>
+         </assocwidget>
+         <assocwidget roleBdoc="" linecolor="#ff0000" indexa="1" usesdiagramfillcolor="0" widgetbid="uad7db1ab733" indexb="1" linewidth="0" seqnum="" textcolor="#000000" usesdiagramusefillcolor="0" totalcounta="2" totalcountb="2" roleAdoc="" widgetaid="ua9372f93081" font="Sans Serif,9,-1,0,50,0,0,0,0,0" visibilityA="0" visibilityB="0" usefillcolor="1" fillcolor="#ffff00" changeabilityA="900" changeabilityB="900" documentation="" type="514">
+          <linepath layout="Polyline">
+           <startpoint startx="380" starty="254"/>
+           <endpoint endx="376" endy="310"/>
+          </linepath>
+          <floatingtext linecolor="#ff0000" usesdiagramfillcolor="1" linewidth="0" textcolor="none" usesdiagramusefillcolor="1" x="336" showstereotype="1" y="272" text="checkSeats" font="Sans Serif,9,-1,0,50,0,0,0,0,0" localid="u031a1737424" pretext="" role="703" width="84" isinstance="0" posttext="" usefillcolor="1" fillcolor="none" xmi.id="u5c18baffdb7" height="19"/>
+         </assocwidget>
+         <assocwidget roleBdoc="" linecolor="#ff0000" indexa="1" usesdiagramfillcolor="0" widgetbid="ue65c01e994f" indexb="1" linewidth="0" seqnum="" textcolor="#000000" usesdiagramusefillcolor="0" totalcounta="2" totalcountb="2" roleAdoc="" widgetaid="uad7db1ab733" font="Sans Serif,9,-1,0,50,0,0,0,0,0" visibilityA="0" visibilityB="0" usefillcolor="1" fillcolor="#ffff00" changeabilityA="900" changeabilityB="900" documentation="" type="514">
+          <linepath layout="Polyline">
+           <startpoint startx="362" starty="324"/>
+           <endpoint endx="331" endy="417"/>
+          </linepath>
+          <floatingtext linecolor="#ff0000" usesdiagramfillcolor="1" linewidth="0" textcolor="none" usesdiagramusefillcolor="1" x="280" showstereotype="1" y="360" text="[seats available]" font="Sans Serif,9,-1,0,50,0,0,0,0,0" localid="ue97eb99d8fa" pretext="" role="703" width="133" isinstance="0" posttext="" usefillcolor="1" fillcolor="none" xmi.id="u70422f908ff" height="19"/>
+         </assocwidget>
+         <assocwidget roleBdoc="" linecolor="#ff0000" indexa="1" usesdiagramfillcolor="0" widgetbid="uc612921c41c" indexb="1" linewidth="0" seqnum="" textcolor="#000000" usesdiagramusefillcolor="0" totalcounta="2" totalcountb="2" roleAdoc="" widgetaid="uad7db1ab733" font="Sans Serif,9,-1,0,50,0,0,0,0,0" visibilityA="0" visibilityB="0" usefillcolor="1" fillcolor="#ffff00" changeabilityA="900" changeabilityB="900" documentation="" type="514">
+          <linepath layout="Polyline">
+           <startpoint startx="390" starty="324"/>
+           <endpoint endx="495" endy="417"/>
+          </linepath>
+          <floatingtext linecolor="#ff0000" usesdiagramfillcolor="1" linewidth="0" textcolor="none" usesdiagramusefillcolor="1" x="400" showstereotype="1" y="360" text="[no seats]" font="Sans Serif,9,-1,0,50,0,0,0,0,0" localid="ubc94b0f1415" pretext="" role="703" width="84" isinstance="0" posttext="" usefillcolor="1" fillcolor="none" xmi.id="u0eba2669210" height="19"/>
+         </assocwidget>
+         <assocwidget roleBdoc="" linecolor="#ff0000" indexa="1" usesdiagramfillcolor="0" widgetbid="u5db47a754a6" indexb="1" linewidth="0" seqnum="" textcolor="#000000" usesdiagramusefillcolor="0" totalcounta="2" totalcountb="2" roleAdoc="" widgetaid="ue65c01e994f" font="Sans Serif,9,-1,0,50,0,0,0,0,0" visibilityA="0" visibilityB="0" usefillcolor="1" fillcolor="#ffff00" changeabilityA="900" changeabilityB="900" documentation="" type="514">
+          <linepath layout="Polyline">
+           <startpoint startx="218" starty="434"/>
+           <endpoint endx="201" endy="495"/>
+          </linepath>
+          <floatingtext linecolor="#ff0000" usesdiagramfillcolor="1" linewidth="0" textcolor="none" usesdiagramusefillcolor="1" x="178" showstereotype="1" y="454" text="payFare" font="Sans Serif,9,-1,0,50,0,0,0,0,0" localid="uf398a8fda0f" pretext="" role="703" width="63" isinstance="0" posttext="" usefillcolor="1" fillcolor="none" xmi.id="u5ff9b19085a" height="19"/>
+         </assocwidget>
+         <assocwidget roleBdoc="" linecolor="#ff0000" indexa="1" usesdiagramfillcolor="0" widgetbid="u39bce6703df" indexb="1" linewidth="0" seqnum="" textcolor="#000000" usesdiagramusefillcolor="0" totalcounta="2" totalcountb="2" roleAdoc="" widgetaid="u5db47a754a6" font="Sans Serif,9,-1,0,50,0,0,0,0,0" visibilityA="0" visibilityB="0" usefillcolor="1" fillcolor="#ffff00" changeabilityA="900" changeabilityB="900" documentation="" type="514">
+          <linepath layout="Polyline">
+           <startpoint startx="201" starty="529"/>
+           <endpoint endx="205" endy="590"/>
+          </linepath>
+          <floatingtext linecolor="#ff0000" usesdiagramfillcolor="1" linewidth="0" textcolor="none" usesdiagramusefillcolor="1" x="168" showstereotype="1" y="549" text="issuePNR" font="Sans Serif,9,-1,0,50,0,0,0,0,0" localid="ud7ec0aa2be6" pretext="" role="703" width="70" isinstance="0" posttext="" usefillcolor="1" fillcolor="none" xmi.id="u70066eadb43" height="19"/>
+         </assocwidget>
+         <assocwidget roleBdoc="" linecolor="#ff0000" indexa="1" usesdiagramfillcolor="0" widgetbid="udf7757380b8" indexb="1" linewidth="0" seqnum="" textcolor="#000000" usesdiagramusefillcolor="0" totalcounta="2" totalcountb="2" roleAdoc="" widgetaid="u39bce6703df" font="Sans Serif,9,-1,0,50,0,0,0,0,0" visibilityA="0" visibilityB="0" usefillcolor="1" fillcolor="#ffff00" changeabilityA="900" changeabilityB="900" documentation="" type="514">
+          <linepath layout="Polyline">
+           <startpoint startx="205" starty="624"/>
+           <endpoint endx="205" endy="685"/>
+          </linepath>
+         </assocwidget>
+         <assocwidget roleBdoc="" linecolor="#ff0000" indexa="1" usesdiagramfillcolor="0" widgetbid="uf78999d557d" indexb="1" linewidth="0" seqnum="" textcolor="#000000" usesdiagramusefillcolor="0" totalcounta="2" totalcountb="2" roleAdoc="" widgetaid="uc612921c41c" font="Sans Serif,9,-1,0,50,0,0,0,0,0" visibilityA="0" visibilityB="0" usefillcolor="1" fillcolor="#ffff00" changeabilityA="900" changeabilityB="900" documentation="" type="514">
+          <linepath layout="Polyline">
+           <startpoint startx="569" starty="434"/>
+           <endpoint endx="580" endy="505"/>
+          </linepath>
+          <floatingtext linecolor="#ff0000" usesdiagramfillcolor="1" linewidth="0" textcolor="none" usesdiagramusefillcolor="1" x="550" showstereotype="1" y="459" text="abort" font="Sans Serif,9,-1,0,50,0,0,0,0,0" localid="u0992b0bbbd0" pretext="" role="703" width="49" isinstance="0" posttext="" usefillcolor="1" fillcolor="none" xmi.id="u48d015fb8e5" height="19"/>
+         </assocwidget>
+        </associations>
+       </diagram>
+      </diagrams>
+     </XMI.extension>
+    </UML:Model>
+    <UML:Model visibility="public" isSpecification="false" namespace="m1" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="Use Case View" name="Use Case View">
+     <UML:Namespace.ownedElement>
+      <UML:Actor visibility="public" isSpecification="false" namespace="Use Case View" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="u989c5a33efe" name="Passenger"/>
+      <UML:Actor visibility="public" isSpecification="false" namespace="Use Case View" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="u29c9b161746" name="Railway Reservation System"/>
+      <UML:Actor visibility="public" isSpecification="false" namespace="Use Case View" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="ub527ae1ab15" name="Central Computer"/>
+      <UML:Actor visibility="public" isSpecification="false" namespace="Use Case View" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="u0f627f8a554" name="Payment Gateway"/>
+      <UML:UseCase visibility="public" isSpecification="false" namespace="Use Case View" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="u31fff346d87" name="Login to Portal"/>
+      <UML:UseCase visibility="public" isSpecification="false" namespace="Use Case View" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="uaa3226115f4" name="Enter Train Number"/>
+      <UML:UseCase visibility="public" isSpecification="false" namespace="Use Case View" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="u9ca7d7c2896" name="Enter Number of Seats"/>
+      <UML:UseCase visibility="public" isSpecification="false" namespace="Use Case View" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="uce2f973fb81" name="Check Seat Availability"/>
+      <UML:UseCase visibility="public" isSpecification="false" namespace="Use Case View" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="u76912eaf571" name="Reserve Ticket"/>
+      <UML:UseCase visibility="public" isSpecification="false" namespace="Use Case View" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="u667887d295c" name="Pay Ticket Fare"/>
+      <UML:UseCase visibility="public" isSpecification="false" namespace="Use Case View" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="uc4c3a6ba90f" name="Accept / Print E-Ticket"/>
+      <UML:UseCase visibility="public" isSpecification="false" namespace="Use Case View" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="u5142acf3073" name="Check Booking Status"/>
+      <UML:UseCase visibility="public" isSpecification="false" namespace="Use Case View" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="ucbd145e000f" name="Cancel Ticket"/>
+      <UML:Association visibility="public" isSpecification="false" namespace="Use Case View" xmi.id="u9f9761f1941" name="">
+       <UML:Association.connection>
+        <UML:AssociationEnd changeability="changeable" visibility="public" isNavigable="true" isSpecification="false" xmi.id="u1dc2c50b869" type="u989c5a33efe" name="" aggregation="none"/>
+        <UML:AssociationEnd changeability="changeable" visibility="public" isNavigable="true" isSpecification="false" xmi.id="u5a2bae48806" type="u31fff346d87" name="" aggregation="none"/>
+       </UML:Association.connection>
+      </UML:Association>
+      <UML:Association visibility="public" isSpecification="false" namespace="Use Case View" xmi.id="ufa55ecce292" name="">
+       <UML:Association.connection>
+        <UML:AssociationEnd changeability="changeable" visibility="public" isNavigable="true" isSpecification="false" xmi.id="u1c0982fa458" type="u989c5a33efe" name="" aggregation="none"/>
+        <UML:AssociationEnd changeability="changeable" visibility="public" isNavigable="true" isSpecification="false" xmi.id="u41b22c631e3" type="uaa3226115f4" name="" aggregation="none"/>
+       </UML:Association.connection>
+      </UML:Association>
+      <UML:Association visibility="public" isSpecification="false" namespace="Use Case View" xmi.id="ud0ef6bef30d" name="">
+       <UML:Association.connection>
+        <UML:AssociationEnd changeability="changeable" visibility="public" isNavigable="true" isSpecification="false" xmi.id="u48dd7fecb91" type="u989c5a33efe" name="" aggregation="none"/>
+        <UML:AssociationEnd changeability="changeable" visibility="public" isNavigable="true" isSpecification="false" xmi.id="ub506720427f" type="u9ca7d7c2896" name="" aggregation="none"/>
+       </UML:Association.connection>
+      </UML:Association>
+      <UML:Association visibility="public" isSpecification="false" namespace="Use Case View" xmi.id="u304d99284c8" name="">
+       <UML:Association.connection>
+        <UML:AssociationEnd changeability="changeable" visibility="public" isNavigable="true" isSpecification="false" xmi.id="ubde00ad03d7" type="u989c5a33efe" name="" aggregation="none"/>
+        <UML:AssociationEnd changeability="changeable" visibility="public" isNavigable="true" isSpecification="false" xmi.id="u165c85b5a89" type="u76912eaf571" name="" aggregation="none"/>
+       </UML:Association.connection>
+      </UML:Association>
+      <UML:Association visibility="public" isSpecification="false" namespace="Use Case View" xmi.id="uff1fc3c13b8" name="">
+       <UML:Association.connection>
+        <UML:AssociationEnd changeability="changeable" visibility="public" isNavigable="true" isSpecification="false" xmi.id="ua0c475edd30" type="u989c5a33efe" name="" aggregation="none"/>
+        <UML:AssociationEnd changeability="changeable" visibility="public" isNavigable="true" isSpecification="false" xmi.id="u8a1f51f2954" type="u5142acf3073" name="" aggregation="none"/>
+       </UML:Association.connection>
+      </UML:Association>
+      <UML:Association visibility="public" isSpecification="false" namespace="Use Case View" xmi.id="u0a7abaee9c1" name="">
+       <UML:Association.connection>
+        <UML:AssociationEnd changeability="changeable" visibility="public" isNavigable="true" isSpecification="false" xmi.id="u59d61ade55c" type="u989c5a33efe" name="" aggregation="none"/>
+        <UML:AssociationEnd changeability="changeable" visibility="public" isNavigable="true" isSpecification="false" xmi.id="u12bb961bc8b" type="ucbd145e000f" name="" aggregation="none"/>
+       </UML:Association.connection>
+      </UML:Association>
+      <UML:Dependency visibility="public" isSpecification="false" namespace="Use Case View" supplier="uce2f973fb81" xmi.id="ua7601d4542f" client="u76912eaf571" name="&lt;&lt;include&gt;&gt;"/>
+      <UML:Dependency visibility="public" isSpecification="false" namespace="Use Case View" supplier="u667887d295c" xmi.id="ua520537018c" client="u76912eaf571" name="&lt;&lt;include&gt;&gt;"/>
+      <UML:Association visibility="public" isSpecification="false" namespace="Use Case View" xmi.id="uf8015bd8177" name="">
+       <UML:Association.connection>
+        <UML:AssociationEnd changeability="changeable" visibility="public" isNavigable="true" isSpecification="false" xmi.id="u1e4b40ff13d" type="u0f627f8a554" name="" aggregation="none"/>
+        <UML:AssociationEnd changeability="changeable" visibility="public" isNavigable="true" isSpecification="false" xmi.id="ue4b36e736ef" type="u667887d295c" name="" aggregation="none"/>
+       </UML:Association.connection>
+      </UML:Association>
+      <UML:Association visibility="public" isSpecification="false" namespace="Use Case View" xmi.id="ue6ef3c167ef" name="">
+       <UML:Association.connection>
+        <UML:AssociationEnd changeability="changeable" visibility="public" isNavigable="true" isSpecification="false" xmi.id="ua3fa2c9022a" type="ub527ae1ab15" name="" aggregation="none"/>
+        <UML:AssociationEnd changeability="changeable" visibility="public" isNavigable="true" isSpecification="false" xmi.id="uc7a7ffc54a4" type="u31fff346d87" name="" aggregation="none"/>
+       </UML:Association.connection>
+      </UML:Association>
+      <UML:Association visibility="public" isSpecification="false" namespace="Use Case View" xmi.id="ub073efc561d" name="">
+       <UML:Association.connection>
+        <UML:AssociationEnd changeability="changeable" visibility="public" isNavigable="true" isSpecification="false" xmi.id="ua62e6872a52" type="ub527ae1ab15" name="" aggregation="none"/>
+        <UML:AssociationEnd changeability="changeable" visibility="public" isNavigable="true" isSpecification="false" xmi.id="u2355dad7283" type="u5142acf3073" name="" aggregation="none"/>
+       </UML:Association.connection>
+      </UML:Association>
+      <UML:Association visibility="public" isSpecification="false" namespace="Use Case View" xmi.id="ueeca7078ec1" name="">
+       <UML:Association.connection>
+        <UML:AssociationEnd changeability="changeable" visibility="public" isNavigable="true" isSpecification="false" xmi.id="u0e8151929be" type="u29c9b161746" name="" aggregation="none"/>
+        <UML:AssociationEnd changeability="changeable" visibility="public" isNavigable="true" isSpecification="false" xmi.id="u28c6f733c84" type="uce2f973fb81" name="" aggregation="none"/>
+       </UML:Association.connection>
+      </UML:Association>
+      <UML:Association visibility="public" isSpecification="false" namespace="Use Case View" xmi.id="u989978e5a15" name="">
+       <UML:Association.connection>
+        <UML:AssociationEnd changeability="changeable" visibility="public" isNavigable="true" isSpecification="false" xmi.id="u02cc255552f" type="u29c9b161746" name="" aggregation="none"/>
+        <UML:AssociationEnd changeability="changeable" visibility="public" isNavigable="true" isSpecification="false" xmi.id="ub9721eb3548" type="uc4c3a6ba90f" name="" aggregation="none"/>
+       </UML:Association.connection>
+      </UML:Association>
+      <UML:Association visibility="public" isSpecification="false" namespace="Use Case View" xmi.id="u0576ba70687" name="">
+       <UML:Association.connection>
+        <UML:AssociationEnd changeability="changeable" visibility="public" isNavigable="true" isSpecification="false" xmi.id="ue0f43f565c9" type="u29c9b161746" name="" aggregation="none"/>
+        <UML:AssociationEnd changeability="changeable" visibility="public" isNavigable="true" isSpecification="false" xmi.id="ucf6cb09e7ed" type="ucbd145e000f" name="" aggregation="none"/>
+       </UML:Association.connection>
+      </UML:Association>
+      <UML:Dependency visibility="public" isSpecification="false" namespace="Use Case View" supplier="u76912eaf571" xmi.id="ua2acfce18c5" client="ucbd145e000f" name="&lt;&lt;extend&gt;&gt;"/>
+     </UML:Namespace.ownedElement>
+     <XMI.extension xmi.extender="umbrello">
+      <diagrams>
+       <diagram showopsig="1" linecolor="#ff0000" snapx="25" showattribassocs="1" snapy="25" linewidth="0" showattsig="1" textcolor="#000000" isopen="1" showpackage="1" showpubliconly="0" showstereotype="1" name="EXP06_use case diagram" font="Sans Serif,9,-1,0,50,0,0,0,0,0" canvasheight="906" canvaswidth="1150" localid="-1" snapcsgrid="0" showgrid="0" showops="1" griddotcolor="#d3d3d3" backgroundcolor="#ffffff" usefillcolor="1" fillcolor="#ffff00" zoom="100" xmi.id="u2d7839e6e50" documentation="" showscope="1" snapgrid="0" showatts="1" type="2">
+        <widgets>
+         <boxwidget width="560" showstereotype="1" x="280" usesdiagramusefillcolor="0" y="40" usesdiagramfillcolor="0" isinstance="0" localid="u7f7a3dc7e1c" fillcolor="#ffff00" height="786" linecolor="#000000" xmi.id="u2e8ba2179ca" textcolor="#000000" usefillcolor="1" linewidth="0" font="Sans Serif,9,-1,0,50,0,0,0,0,0"/>
+         <floatingtext linecolor="#ff0000" usesdiagramfillcolor="0" linewidth="0" textcolor="#000000" usesdiagramusefillcolor="0" x="460" showstereotype="1" y="56" text="E-TICKETING SYSTEM" font="Sans Serif,9,-1,0,50,0,0,0,0,0" localid="ue0183cef93a" pretext="" role="700" width="200" isinstance="0" posttext="" usefillcolor="1" fillcolor="#ffff00" xmi.id="u95b1d6ac15c" height="20"/>
+         <actorwidget width="150" showstereotype="1" x="50" usesdiagramusefillcolor="0" y="140" usesdiagramfillcolor="0" isinstance="0" localid="ub7a549c5c78" fillcolor="#ffff00" height="150" linecolor="#ff0000" xmi.id="u989c5a33efe" textcolor="#000000" usefillcolor="1" linewidth="0" font="Sans Serif,9,-1,0,50,0,0,0,0,0"/>
+         <actorwidget width="150" showstereotype="1" x="920" usesdiagramusefillcolor="0" y="120" usesdiagramfillcolor="0" isinstance="0" localid="ucb7b73cb635" fillcolor="#ffff00" height="150" linecolor="#ff0000" xmi.id="u29c9b161746" textcolor="#000000" usefillcolor="1" linewidth="0" font="Sans Serif,9,-1,0,50,0,0,0,0,0"/>
+         <actorwidget width="150" showstereotype="1" x="920" usesdiagramusefillcolor="0" y="340" usesdiagramfillcolor="0" isinstance="0" localid="u2d4cbaebf5b" fillcolor="#ffff00" height="150" linecolor="#ff0000" xmi.id="ub527ae1ab15" textcolor="#000000" usefillcolor="1" linewidth="0" font="Sans Serif,9,-1,0,50,0,0,0,0,0"/>
+         <actorwidget width="150" showstereotype="1" x="920" usesdiagramusefillcolor="0" y="560" usesdiagramfillcolor="0" isinstance="0" localid="u1b148f9f5cb" fillcolor="#ffff00" height="150" linecolor="#ff0000" xmi.id="u0f627f8a554" textcolor="#000000" usefillcolor="1" linewidth="0" font="Sans Serif,9,-1,0,50,0,0,0,0,0"/>
+         <usecasewidget width="170" showstereotype="1" x="340" usesdiagramusefillcolor="0" y="100" usesdiagramfillcolor="0" isinstance="0" localid="u94e53cf5a0c" fillcolor="#ffff00" height="52" linecolor="#ff0000" xmi.id="u31fff346d87" textcolor="#000000" usefillcolor="1" linewidth="0" font="Sans Serif,9,-1,0,50,0,0,0,0,0"/>
+         <usecasewidget width="170" showstereotype="1" x="560" usesdiagramusefillcolor="0" y="166" usesdiagramfillcolor="0" isinstance="0" localid="u3a733a9ccde" fillcolor="#ffff00" height="52" linecolor="#ff0000" xmi.id="uaa3226115f4" textcolor="#000000" usefillcolor="1" linewidth="0" font="Sans Serif,9,-1,0,50,0,0,0,0,0"/>
+         <usecasewidget width="187" showstereotype="1" x="340" usesdiagramusefillcolor="0" y="232" usesdiagramfillcolor="0" isinstance="0" localid="u981cd5b27d4" fillcolor="#ffff00" height="52" linecolor="#ff0000" xmi.id="u9ca7d7c2896" textcolor="#000000" usefillcolor="1" linewidth="0" font="Sans Serif,9,-1,0,50,0,0,0,0,0"/>
+         <usecasewidget width="201" showstereotype="1" x="560" usesdiagramusefillcolor="0" y="298" usesdiagramfillcolor="0" isinstance="0" localid="u9ab67b71683" fillcolor="#ffff00" height="52" linecolor="#ff0000" xmi.id="uce2f973fb81" textcolor="#000000" usefillcolor="1" linewidth="0" font="Sans Serif,9,-1,0,50,0,0,0,0,0"/>
+         <usecasewidget width="170" showstereotype="1" x="340" usesdiagramusefillcolor="0" y="364" usesdiagramfillcolor="0" isinstance="0" localid="u4032abb4e1b" fillcolor="#ffff00" height="52" linecolor="#ff0000" xmi.id="u76912eaf571" textcolor="#000000" usefillcolor="1" linewidth="0" font="Sans Serif,9,-1,0,50,0,0,0,0,0"/>
+         <usecasewidget width="170" showstereotype="1" x="560" usesdiagramusefillcolor="0" y="430" usesdiagramfillcolor="0" isinstance="0" localid="ua3b89afda07" fillcolor="#ffff00" height="52" linecolor="#ff0000" xmi.id="u667887d295c" textcolor="#000000" usefillcolor="1" linewidth="0" font="Sans Serif,9,-1,0,50,0,0,0,0,0"/>
+         <usecasewidget width="201" showstereotype="1" x="340" usesdiagramusefillcolor="0" y="496" usesdiagramfillcolor="0" isinstance="0" localid="ud2ad7597299" fillcolor="#ffff00" height="52" linecolor="#ff0000" xmi.id="uc4c3a6ba90f" textcolor="#000000" usefillcolor="1" linewidth="0" font="Sans Serif,9,-1,0,50,0,0,0,0,0"/>
+         <usecasewidget width="180" showstereotype="1" x="560" usesdiagramusefillcolor="0" y="562" usesdiagramfillcolor="0" isinstance="0" localid="u8ddab1f49cf" fillcolor="#ffff00" height="52" linecolor="#ff0000" xmi.id="u5142acf3073" textcolor="#000000" usefillcolor="1" linewidth="0" font="Sans Serif,9,-1,0,50,0,0,0,0,0"/>
+         <usecasewidget width="170" showstereotype="1" x="340" usesdiagramusefillcolor="0" y="628" usesdiagramfillcolor="0" isinstance="0" localid="u84a40168031" fillcolor="#ffff00" height="52" linecolor="#ff0000" xmi.id="ucbd145e000f" textcolor="#000000" usefillcolor="1" linewidth="0" font="Sans Serif,9,-1,0,50,0,0,0,0,0"/>
+        </widgets>
+        <messages/>
+        <associations>
+         <assocwidget indexa="1" indexb="1" usesdiagramusefillcolor="0" widgetaid="u989c5a33efe" usesdiagramfillcolor="0" fillcolor="#ffff00" linecolor="#ff0000" seqnum="" totalcounta="2" xmi.id="u9f9761f1941" widgetbid="u31fff346d87" totalcountb="2" type="503" textcolor="none" usefillcolor="1" linewidth="0" font="Sans Serif,9,-1,0,50,0,0,0,0,0">
+          <linepath layout="Polyline">
+           <startpoint startx="200" starty="215"/>
+           <endpoint endx="340" endy="126"/>
+          </linepath>
+         </assocwidget>
+         <assocwidget indexa="1" indexb="1" usesdiagramusefillcolor="0" widgetaid="u989c5a33efe" usesdiagramfillcolor="0" fillcolor="#ffff00" linecolor="#ff0000" seqnum="" totalcounta="2" xmi.id="ufa55ecce292" widgetbid="uaa3226115f4" totalcountb="2" type="503" textcolor="none" usefillcolor="1" linewidth="0" font="Sans Serif,9,-1,0,50,0,0,0,0,0">
+          <linepath layout="Polyline">
+           <startpoint startx="200" starty="215"/>
+           <endpoint endx="560" endy="192"/>
+          </linepath>
+         </assocwidget>
+         <assocwidget indexa="1" indexb="1" usesdiagramusefillcolor="0" widgetaid="u989c5a33efe" usesdiagramfillcolor="0" fillcolor="#ffff00" linecolor="#ff0000" seqnum="" totalcounta="2" xmi.id="ud0ef6bef30d" widgetbid="u9ca7d7c2896" totalcountb="2" type="503" textcolor="none" usefillcolor="1" linewidth="0" font="Sans Serif,9,-1,0,50,0,0,0,0,0">
+          <linepath layout="Polyline">
+           <startpoint startx="200" starty="215"/>
+           <endpoint endx="340" endy="258"/>
+          </linepath>
+         </assocwidget>
+         <assocwidget indexa="1" indexb="1" usesdiagramusefillcolor="0" widgetaid="u989c5a33efe" usesdiagramfillcolor="0" fillcolor="#ffff00" linecolor="#ff0000" seqnum="" totalcounta="2" xmi.id="u304d99284c8" widgetbid="u76912eaf571" totalcountb="2" type="503" textcolor="none" usefillcolor="1" linewidth="0" font="Sans Serif,9,-1,0,50,0,0,0,0,0">
+          <linepath layout="Polyline">
+           <startpoint startx="200" starty="215"/>
+           <endpoint endx="340" endy="390"/>
+          </linepath>
+         </assocwidget>
+         <assocwidget indexa="1" indexb="1" usesdiagramusefillcolor="0" widgetaid="u989c5a33efe" usesdiagramfillcolor="0" fillcolor="#ffff00" linecolor="#ff0000" seqnum="" totalcounta="2" xmi.id="uff1fc3c13b8" widgetbid="u5142acf3073" totalcountb="2" type="503" textcolor="none" usefillcolor="1" linewidth="0" font="Sans Serif,9,-1,0,50,0,0,0,0,0">
+          <linepath layout="Polyline">
+           <startpoint startx="200" starty="215"/>
+           <endpoint endx="560" endy="588"/>
+          </linepath>
+         </assocwidget>
+         <assocwidget indexa="1" indexb="1" usesdiagramusefillcolor="0" widgetaid="u989c5a33efe" usesdiagramfillcolor="0" fillcolor="#ffff00" linecolor="#ff0000" seqnum="" totalcounta="2" xmi.id="u0a7abaee9c1" widgetbid="ucbd145e000f" totalcountb="2" type="503" textcolor="none" usefillcolor="1" linewidth="0" font="Sans Serif,9,-1,0,50,0,0,0,0,0">
+          <linepath layout="Polyline">
+           <startpoint startx="125" starty="290"/>
+           <endpoint endx="425" endy="628"/>
+          </linepath>
+         </assocwidget>
+         <assocwidget indexa="1" indexb="1" usesdiagramusefillcolor="0" widgetaid="u76912eaf571" usesdiagramfillcolor="0" fillcolor="#ffff00" linecolor="#ff0000" seqnum="" totalcounta="2" xmi.id="ua7601d4542f" widgetbid="uce2f973fb81" totalcountb="2" type="502" textcolor="none" usefillcolor="1" linewidth="0" font="Sans Serif,9,-1,0,50,0,0,0,0,0">
+          <linepath layout="Polyline">
+           <startpoint startx="510" starty="390"/>
+           <endpoint endx="560" endy="324"/>
+          </linepath>
+          <floatingtext linecolor="#ff0000" usesdiagramfillcolor="1" linewidth="0" textcolor="none" usesdiagramusefillcolor="1" x="491" showstereotype="1" y="347" text="&lt;&lt;include&gt;&gt;" font="Sans Serif,9,-1,0,50,0,0,0,0,0" localid="u47c688d56e0" pretext="" role="703" width="89" isinstance="0" posttext="" usefillcolor="1" fillcolor="none" xmi.id="u0e55033af54" height="19"/>
+         </assocwidget>
+         <assocwidget indexa="1" indexb="1" usesdiagramusefillcolor="0" widgetaid="u76912eaf571" usesdiagramfillcolor="0" fillcolor="#ffff00" linecolor="#ff0000" seqnum="" totalcounta="2" xmi.id="ua520537018c" widgetbid="u667887d295c" totalcountb="2" type="502" textcolor="none" usefillcolor="1" linewidth="0" font="Sans Serif,9,-1,0,50,0,0,0,0,0">
+          <linepath layout="Polyline">
+           <startpoint startx="510" starty="390"/>
+           <endpoint endx="560" endy="456"/>
+          </linepath>
+          <floatingtext linecolor="#ff0000" usesdiagramfillcolor="1" linewidth="0" textcolor="none" usesdiagramusefillcolor="1" x="491" showstereotype="1" y="413" text="&lt;&lt;include&gt;&gt;" font="Sans Serif,9,-1,0,50,0,0,0,0,0" localid="uab517ba6571" pretext="" role="703" width="89" isinstance="0" posttext="" usefillcolor="1" fillcolor="none" xmi.id="u2991040cccc" height="19"/>
+         </assocwidget>
+         <assocwidget indexa="1" indexb="1" usesdiagramusefillcolor="0" widgetaid="u0f627f8a554" usesdiagramfillcolor="0" fillcolor="#ffff00" linecolor="#ff0000" seqnum="" totalcounta="2" xmi.id="uf8015bd8177" widgetbid="u667887d295c" totalcountb="2" type="503" textcolor="none" usefillcolor="1" linewidth="0" font="Sans Serif,9,-1,0,50,0,0,0,0,0">
+          <linepath layout="Polyline">
+           <startpoint startx="920" starty="635"/>
+           <endpoint endx="730" endy="456"/>
+          </linepath>
+         </assocwidget>
+         <assocwidget indexa="1" indexb="1" usesdiagramusefillcolor="0" widgetaid="ub527ae1ab15" usesdiagramfillcolor="0" fillcolor="#ffff00" linecolor="#ff0000" seqnum="" totalcounta="2" xmi.id="ue6ef3c167ef" widgetbid="u31fff346d87" totalcountb="2" type="503" textcolor="none" usefillcolor="1" linewidth="0" font="Sans Serif,9,-1,0,50,0,0,0,0,0">
+          <linepath layout="Polyline">
+           <startpoint startx="920" starty="415"/>
+           <endpoint endx="510" endy="126"/>
+          </linepath>
+         </assocwidget>
+         <assocwidget indexa="1" indexb="1" usesdiagramusefillcolor="0" widgetaid="ub527ae1ab15" usesdiagramfillcolor="0" fillcolor="#ffff00" linecolor="#ff0000" seqnum="" totalcounta="2" xmi.id="ub073efc561d" widgetbid="u5142acf3073" totalcountb="2" type="503" textcolor="none" usefillcolor="1" linewidth="0" font="Sans Serif,9,-1,0,50,0,0,0,0,0">
+          <linepath layout="Polyline">
+           <startpoint startx="920" starty="415"/>
+           <endpoint endx="740" endy="588"/>
+          </linepath>
+         </assocwidget>
+         <assocwidget indexa="1" indexb="1" usesdiagramusefillcolor="0" widgetaid="u29c9b161746" usesdiagramfillcolor="0" fillcolor="#ffff00" linecolor="#ff0000" seqnum="" totalcounta="2" xmi.id="ueeca7078ec1" widgetbid="uce2f973fb81" totalcountb="2" type="503" textcolor="none" usefillcolor="1" linewidth="0" font="Sans Serif,9,-1,0,50,0,0,0,0,0">
+          <linepath layout="Polyline">
+           <startpoint startx="920" starty="195"/>
+           <endpoint endx="761" endy="324"/>
+          </linepath>
+         </assocwidget>
+         <assocwidget indexa="1" indexb="1" usesdiagramusefillcolor="0" widgetaid="u29c9b161746" usesdiagramfillcolor="0" fillcolor="#ffff00" linecolor="#ff0000" seqnum="" totalcounta="2" xmi.id="u989978e5a15" widgetbid="uc4c3a6ba90f" totalcountb="2" type="503" textcolor="none" usefillcolor="1" linewidth="0" font="Sans Serif,9,-1,0,50,0,0,0,0,0">
+          <linepath layout="Polyline">
+           <startpoint startx="920" starty="195"/>
+           <endpoint endx="541" endy="522"/>
+          </linepath>
+         </assocwidget>
+         <assocwidget indexa="1" indexb="1" usesdiagramusefillcolor="0" widgetaid="u29c9b161746" usesdiagramfillcolor="0" fillcolor="#ffff00" linecolor="#ff0000" seqnum="" totalcounta="2" xmi.id="u0576ba70687" widgetbid="ucbd145e000f" totalcountb="2" type="503" textcolor="none" usefillcolor="1" linewidth="0" font="Sans Serif,9,-1,0,50,0,0,0,0,0">
+          <linepath layout="Polyline">
+           <startpoint startx="920" starty="195"/>
+           <endpoint endx="510" endy="654"/>
+          </linepath>
+         </assocwidget>
+         <assocwidget indexa="1" indexb="1" usesdiagramusefillcolor="0" widgetaid="ucbd145e000f" usesdiagramfillcolor="0" fillcolor="#ffff00" linecolor="#ff0000" seqnum="" totalcounta="2" xmi.id="ua2acfce18c5" widgetbid="u76912eaf571" totalcountb="2" type="502" textcolor="none" usefillcolor="1" linewidth="0" font="Sans Serif,9,-1,0,50,0,0,0,0,0">
+          <linepath layout="Polyline">
+           <startpoint startx="425" starty="628"/>
+           <endpoint endx="425" endy="416"/>
+          </linepath>
+          <floatingtext linecolor="#ff0000" usesdiagramfillcolor="1" linewidth="0" textcolor="none" usesdiagramusefillcolor="1" x="384" showstereotype="1" y="512" text="&lt;&lt;extend&gt;&gt;" font="Sans Serif,9,-1,0,50,0,0,0,0,0" localid="ucfb606db9c2" pretext="" role="703" width="82" isinstance="0" posttext="" usefillcolor="1" fillcolor="none" xmi.id="ubf355d68ece" height="19"/>
+         </assocwidget>
+        </associations>
+       </diagram>
+      </diagrams>
+     </XMI.extension>
+    </UML:Model>
+    <UML:Model visibility="public" isSpecification="false" namespace="m1" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="Component View" name="Component View">
+     <UML:Namespace.ownedElement>
+      <UML:Component visibility="public" isSpecification="false" namespace="Component View" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="ueacab278ca4" name="E-Ticketing Web UI" executable="0"/>
+      <UML:Component visibility="public" isSpecification="false" namespace="Component View" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="u7b439466ad7" name="Auth &amp; Session Manager" executable="0"/>
+      <UML:Component visibility="public" isSpecification="false" namespace="Component View" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="uc228bb7b8e9" name="Railway Reservation Engine" executable="0"/>
+      <UML:Component visibility="public" isSpecification="false" namespace="Component View" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="ucf99fb16efb" name="Payment &amp; Refund Service" executable="0"/>
+      <UML:Component visibility="public" isSpecification="false" namespace="Component View" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="u2038b476fce" name="Train &amp; PNR Database" executable="0"/>
+      <UML:Dependency visibility="public" isSpecification="false" namespace="Component View" supplier="u7b439466ad7" xmi.id="ud56a966b1dd" client="ueacab278ca4" name="&lt;&lt;authenticates&gt;&gt;"/>
+      <UML:Dependency visibility="public" isSpecification="false" namespace="Component View" supplier="uc228bb7b8e9" xmi.id="uadb5178c1d3" client="ueacab278ca4" name="&lt;&lt;books/cancels&gt;&gt;"/>
+      <UML:Dependency visibility="public" isSpecification="false" namespace="Component View" supplier="ucf99fb16efb" xmi.id="ubef53e92385" client="uc228bb7b8e9" name="&lt;&lt;charges fare&gt;&gt;"/>
+      <UML:Dependency visibility="public" isSpecification="false" namespace="Component View" supplier="u2038b476fce" xmi.id="uae7543e6013" client="uc228bb7b8e9" name="&lt;&lt;updates seats&gt;&gt;"/>
+      <UML:Dependency visibility="public" isSpecification="false" namespace="Component View" supplier="u2038b476fce" xmi.id="uaa32eb44eda" client="u7b439466ad7" name="&lt;&lt;verifies user&gt;&gt;"/>
+     </UML:Namespace.ownedElement>
+     <XMI.extension xmi.extender="umbrello">
+      <diagrams>
+       <diagram showopsig="1" linecolor="#ff0000" snapx="25" showattribassocs="1" snapy="25" linewidth="0" showattsig="1" textcolor="#000000" isopen="1" showpackage="1" showpubliconly="0" showstereotype="1" name="EXP06_component diagram" font="Sans Serif,9,-1,0,50,0,0,0,0,0" canvasheight="750" canvaswidth="1150" localid="-1" snapcsgrid="0" showgrid="0" showops="1" griddotcolor="#d3d3d3" backgroundcolor="#ffffff" usefillcolor="1" fillcolor="#ffff00" zoom="100" xmi.id="uc0b11fd1497" documentation="" showscope="1" snapgrid="0" showatts="1" type="7">
+        <widgets>
+         <componentwidget width="220" showstereotype="1" x="80" usesdiagramusefillcolor="0" y="100" usesdiagramfillcolor="0" isinstance="0" localid="ud4f71cd5e45" fillcolor="#ffff00" height="74" linecolor="#ff0000" xmi.id="ueacab278ca4" textcolor="#000000" usefillcolor="1" linewidth="0" font="Sans Serif,9,-1,0,50,0,0,0,0,0"/>
+         <componentwidget width="220" showstereotype="1" x="420" usesdiagramusefillcolor="0" y="100" usesdiagramfillcolor="0" isinstance="0" localid="u866be823db1" fillcolor="#ffff00" height="74" linecolor="#ff0000" xmi.id="u7b439466ad7" textcolor="#000000" usefillcolor="1" linewidth="0" font="Sans Serif,9,-1,0,50,0,0,0,0,0"/>
+         <componentwidget width="242" showstereotype="1" x="780" usesdiagramusefillcolor="0" y="100" usesdiagramfillcolor="0" isinstance="0" localid="u53973cb0465" fillcolor="#ffff00" height="74" linecolor="#ff0000" xmi.id="uc228bb7b8e9" textcolor="#000000" usefillcolor="1" linewidth="0" font="Sans Serif,9,-1,0,50,0,0,0,0,0"/>
+         <componentwidget width="228" showstereotype="1" x="420" usesdiagramusefillcolor="0" y="320" usesdiagramfillcolor="0" isinstance="0" localid="u1a0f5bb9688" fillcolor="#ffff00" height="74" linecolor="#ff0000" xmi.id="ucf99fb16efb" textcolor="#000000" usefillcolor="1" linewidth="0" font="Sans Serif,9,-1,0,50,0,0,0,0,0"/>
+         <componentwidget width="220" showstereotype="1" x="780" usesdiagramusefillcolor="0" y="320" usesdiagramfillcolor="0" isinstance="0" localid="u9e0f5d7bac4" fillcolor="#ffff00" height="74" linecolor="#ff0000" xmi.id="u2038b476fce" textcolor="#000000" usefillcolor="1" linewidth="0" font="Sans Serif,9,-1,0,50,0,0,0,0,0"/>
+        </widgets>
+        <messages/>
+        <associations>
+         <assocwidget indexa="1" indexb="1" usesdiagramusefillcolor="0" widgetaid="ueacab278ca4" usesdiagramfillcolor="0" fillcolor="#ffff00" linecolor="#ff0000" seqnum="" totalcounta="2" xmi.id="ud56a966b1dd" widgetbid="u7b439466ad7" totalcountb="2" type="502" textcolor="#000000" usefillcolor="1" linewidth="0" font="Sans Serif,9,-1,0,50,0,0,0,0,0">
+          <linepath layout="Polyline">
+           <startpoint startx="300" starty="137"/>
+           <endpoint endx="420" endy="137"/>
+          </linepath>
+          <floatingtext linecolor="#ff0000" usesdiagramfillcolor="1" linewidth="0" textcolor="none" usesdiagramusefillcolor="1" x="295" showstereotype="1" y="127" text="&lt;&lt;authenticates&gt;&gt;" font="Sans Serif,9,-1,0,50,0,0,0,0,0" localid="u5446e61a6d1" pretext="" role="703" width="131" isinstance="0" posttext="" usefillcolor="1" fillcolor="none" xmi.id="u40e945ce2f0" height="19"/>
+         </assocwidget>
+         <assocwidget indexa="1" indexb="1" usesdiagramusefillcolor="0" widgetaid="ueacab278ca4" usesdiagramfillcolor="0" fillcolor="#ffff00" linecolor="#ff0000" seqnum="" totalcounta="2" xmi.id="uadb5178c1d3" widgetbid="uc228bb7b8e9" totalcountb="2" type="502" textcolor="#000000" usefillcolor="1" linewidth="0" font="Sans Serif,9,-1,0,50,0,0,0,0,0">
+          <linepath layout="Polyline">
+           <startpoint startx="300" starty="137"/>
+           <endpoint endx="780" endy="137"/>
+          </linepath>
+          <floatingtext linecolor="#ff0000" usesdiagramfillcolor="1" linewidth="0" textcolor="none" usesdiagramusefillcolor="1" x="475" showstereotype="1" y="127" text="&lt;&lt;books/cancels&gt;&gt;" font="Sans Serif,9,-1,0,50,0,0,0,0,0" localid="ue4c2a65b0ad" pretext="" role="703" width="131" isinstance="0" posttext="" usefillcolor="1" fillcolor="none" xmi.id="uf38b704e8b7" height="19"/>
+         </assocwidget>
+         <assocwidget indexa="1" indexb="1" usesdiagramusefillcolor="0" widgetaid="uc228bb7b8e9" usesdiagramfillcolor="0" fillcolor="#ffff00" linecolor="#ff0000" seqnum="" totalcounta="2" xmi.id="ubef53e92385" widgetbid="ucf99fb16efb" totalcountb="2" type="502" textcolor="#000000" usefillcolor="1" linewidth="0" font="Sans Serif,9,-1,0,50,0,0,0,0,0">
+          <linepath layout="Polyline">
+           <startpoint startx="780" starty="137"/>
+           <endpoint endx="648" endy="357"/>
+          </linepath>
+          <floatingtext linecolor="#ff0000" usesdiagramfillcolor="1" linewidth="0" textcolor="none" usesdiagramusefillcolor="1" x="652" showstereotype="1" y="237" text="&lt;&lt;charges fare&gt;&gt;" font="Sans Serif,9,-1,0,50,0,0,0,0,0" localid="ub187ff2dbe9" pretext="" role="703" width="124" isinstance="0" posttext="" usefillcolor="1" fillcolor="none" xmi.id="u34636e4aa56" height="19"/>
+         </assocwidget>
+         <assocwidget indexa="1" indexb="1" usesdiagramusefillcolor="0" widgetaid="uc228bb7b8e9" usesdiagramfillcolor="0" fillcolor="#ffff00" linecolor="#ff0000" seqnum="" totalcounta="2" xmi.id="uae7543e6013" widgetbid="u2038b476fce" totalcountb="2" type="502" textcolor="#000000" usefillcolor="1" linewidth="0" font="Sans Serif,9,-1,0,50,0,0,0,0,0">
+          <linepath layout="Polyline">
+           <startpoint startx="901" starty="174"/>
+           <endpoint endx="890" endy="320"/>
+          </linepath>
+          <floatingtext linecolor="#ff0000" usesdiagramfillcolor="1" linewidth="0" textcolor="none" usesdiagramusefillcolor="1" x="830" showstereotype="1" y="237" text="&lt;&lt;updates seats&gt;&gt;" font="Sans Serif,9,-1,0,50,0,0,0,0,0" localid="u97c22e1620c" pretext="" role="703" width="131" isinstance="0" posttext="" usefillcolor="1" fillcolor="none" xmi.id="u96dfe0ffc44" height="19"/>
+         </assocwidget>
+         <assocwidget indexa="1" indexb="1" usesdiagramusefillcolor="0" widgetaid="u7b439466ad7" usesdiagramfillcolor="0" fillcolor="#ffff00" linecolor="#ff0000" seqnum="" totalcounta="2" xmi.id="uaa32eb44eda" widgetbid="u2038b476fce" totalcountb="2" type="502" textcolor="#000000" usefillcolor="1" linewidth="0" font="Sans Serif,9,-1,0,50,0,0,0,0,0">
+          <linepath layout="Polyline">
+           <startpoint startx="640" starty="137"/>
+           <endpoint endx="780" endy="357"/>
+          </linepath>
+          <floatingtext linecolor="#ff0000" usesdiagramfillcolor="1" linewidth="0" textcolor="none" usesdiagramusefillcolor="1" x="645" showstereotype="1" y="237" text="&lt;&lt;verifies user&gt;&gt;" font="Sans Serif,9,-1,0,50,0,0,0,0,0" localid="uab911b765f1" pretext="" role="703" width="131" isinstance="0" posttext="" usefillcolor="1" fillcolor="none" xmi.id="u47ff845aa97" height="19"/>
+         </assocwidget>
+        </associations>
+       </diagram>
+      </diagrams>
+     </XMI.extension>
+    </UML:Model>
+    <UML:Model visibility="public" isSpecification="false" namespace="m1" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="Deployment View" name="Deployment View">
+     <UML:Namespace.ownedElement>
+      <UML:Node visibility="public" isSpecification="false" namespace="Deployment View" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="u79f9d23889b" name="Passenger Browser / Mobile"/>
+      <UML:Node visibility="public" isSpecification="false" namespace="Deployment View" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="ubd8d87d680b" name="Central E-Ticketing Server"/>
+      <UML:Node visibility="public" isSpecification="false" namespace="Deployment View" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="u70eb1689370" name="Railway Reservation Cluster"/>
+      <UML:Association visibility="public" isSpecification="false" namespace="Deployment View" xmi.id="u3d736616f2e" name="HTTPS">
+       <UML:Association.connection>
+        <UML:AssociationEnd changeability="changeable" visibility="public" isNavigable="true" isSpecification="false" xmi.id="ued826801121" type="u79f9d23889b" name="" aggregation="none"/>
+        <UML:AssociationEnd changeability="changeable" visibility="public" isNavigable="true" isSpecification="false" xmi.id="u56b20ee0592" type="ubd8d87d680b" name="" aggregation="none"/>
+       </UML:Association.connection>
+      </UML:Association>
+      <UML:Association visibility="public" isSpecification="false" namespace="Deployment View" xmi.id="u094130eff71" name="High-Speed Fiber Link">
+       <UML:Association.connection>
+        <UML:AssociationEnd changeability="changeable" visibility="public" isNavigable="true" isSpecification="false" xmi.id="ub0b77e78944" type="ubd8d87d680b" name="" aggregation="none"/>
+        <UML:AssociationEnd changeability="changeable" visibility="public" isNavigable="true" isSpecification="false" xmi.id="uf5fa6785373" type="u70eb1689370" name="" aggregation="none"/>
+       </UML:Association.connection>
+      </UML:Association>
+     </UML:Namespace.ownedElement>
+     <XMI.extension xmi.extender="umbrello">
+      <diagrams>
+       <diagram showopsig="1" linecolor="#ff0000" snapx="25" showattribassocs="1" snapy="25" linewidth="0" showattsig="1" textcolor="#000000" isopen="1" showpackage="1" showpubliconly="0" showstereotype="1" name="EXP06_deployment diagram" font="Sans Serif,9,-1,0,50,0,0,0,0,0" canvasheight="800" canvaswidth="1200" localid="-1" snapcsgrid="0" showgrid="0" showops="1" griddotcolor="#d3d3d3" backgroundcolor="#ffffff" usefillcolor="1" fillcolor="#ffff00" zoom="100" xmi.id="u41e7ae8b374" documentation="" showscope="1" snapgrid="0" showatts="1" type="8">
+        <widgets>
+         <nodewidget width="360" showstereotype="1" x="60" usesdiagramusefillcolor="0" y="80" usesdiagramfillcolor="0" isinstance="0" localid="u0006deec656" fillcolor="#ffff00" height="210" linecolor="#ff0000" xmi.id="u79f9d23889b" textcolor="#000000" usefillcolor="1" linewidth="0" font="Sans Serif,9,-1,0,50,0,0,0,0,0"/>
+         <componentwidget width="240" showstereotype="1" x="120" usesdiagramusefillcolor="0" y="145" usesdiagramfillcolor="0" isinstance="1" localid="ube33d8eeb2a" fillcolor="#ffff00" height="70" linecolor="#ff0000" xmi.id="ueacab278ca4" textcolor="#000000" usefillcolor="1" linewidth="0" font="Sans Serif,9,-1,0,50,0,0,0,0,0"/>
+         <nodewidget width="360" showstereotype="1" x="500" usesdiagramusefillcolor="0" y="80" usesdiagramfillcolor="0" isinstance="0" localid="u8388d2dc2d9" fillcolor="#ffff00" height="280" linecolor="#ff0000" xmi.id="ubd8d87d680b" textcolor="#000000" usefillcolor="1" linewidth="0" font="Sans Serif,9,-1,0,50,0,0,0,0,0"/>
+         <componentwidget width="240" showstereotype="1" x="560" usesdiagramusefillcolor="0" y="145" usesdiagramfillcolor="0" isinstance="1" localid="ud7b014e0dbe" fillcolor="#ffff00" height="70" linecolor="#ff0000" xmi.id="u7b439466ad7" textcolor="#000000" usefillcolor="1" linewidth="0" font="Sans Serif,9,-1,0,50,0,0,0,0,0"/>
+         <componentwidget width="240" showstereotype="1" x="560" usesdiagramusefillcolor="0" y="235" usesdiagramfillcolor="0" isinstance="1" localid="uef20e339fb0" fillcolor="#ffff00" height="70" linecolor="#ff0000" xmi.id="ucf99fb16efb" textcolor="#000000" usefillcolor="1" linewidth="0" font="Sans Serif,9,-1,0,50,0,0,0,0,0"/>
+         <nodewidget width="360" showstereotype="1" x="500" usesdiagramusefillcolor="0" y="380" usesdiagramfillcolor="0" isinstance="0" localid="uf80eb91d58f" fillcolor="#ffff00" height="280" linecolor="#ff0000" xmi.id="u70eb1689370" textcolor="#000000" usefillcolor="1" linewidth="0" font="Sans Serif,9,-1,0,50,0,0,0,0,0"/>
+         <componentwidget width="240" showstereotype="1" x="560" usesdiagramusefillcolor="0" y="445" usesdiagramfillcolor="0" isinstance="1" localid="u12a31d2dea6" fillcolor="#ffff00" height="70" linecolor="#ff0000" xmi.id="uc228bb7b8e9" textcolor="#000000" usefillcolor="1" linewidth="0" font="Sans Serif,9,-1,0,50,0,0,0,0,0"/>
+         <componentwidget width="240" showstereotype="1" x="560" usesdiagramusefillcolor="0" y="535" usesdiagramfillcolor="0" isinstance="1" localid="ud9934818608" fillcolor="#ffff00" height="70" linecolor="#ff0000" xmi.id="u2038b476fce" textcolor="#000000" usefillcolor="1" linewidth="0" font="Sans Serif,9,-1,0,50,0,0,0,0,0"/>
+        </widgets>
+        <messages/>
+        <associations>
+         <assocwidget indexa="1" indexb="1" usesdiagramusefillcolor="0" widgetaid="u79f9d23889b" usesdiagramfillcolor="0" fillcolor="#ffff00" linecolor="#ff0000" seqnum="" totalcounta="2" xmi.id="u3d736616f2e" widgetbid="ubd8d87d680b" totalcountb="2" type="503" textcolor="#000000" usefillcolor="1" linewidth="0" font="Sans Serif,9,-1,0,50,0,0,0,0,0">
+          <linepath layout="Polyline">
+           <startpoint startx="420" starty="185"/>
+           <endpoint endx="500" endy="220"/>
+          </linepath>
+          <floatingtext linecolor="#ff0000" usesdiagramfillcolor="1" linewidth="0" textcolor="none" usesdiagramusefillcolor="1" x="425" showstereotype="1" y="192" text="HTTPS" font="Sans Serif,9,-1,0,50,0,0,0,0,0" localid="uaf278ebdfa8" pretext="" role="703" width="70" isinstance="0" posttext="" usefillcolor="1" fillcolor="none" xmi.id="udf0943e3afa" height="19"/>
+         </assocwidget>
+         <assocwidget indexa="1" indexb="1" usesdiagramusefillcolor="0" widgetaid="ubd8d87d680b" usesdiagramfillcolor="0" fillcolor="#ffff00" linecolor="#ff0000" seqnum="" totalcounta="2" xmi.id="u094130eff71" widgetbid="u70eb1689370" totalcountb="2" type="503" textcolor="#000000" usefillcolor="1" linewidth="0" font="Sans Serif,9,-1,0,50,0,0,0,0,0">
+          <linepath layout="Polyline">
+           <startpoint startx="680" starty="360"/>
+           <endpoint endx="680" endy="380"/>
+          </linepath>
+          <floatingtext linecolor="#ff0000" usesdiagramfillcolor="1" linewidth="0" textcolor="none" usesdiagramusefillcolor="1" x="600" showstereotype="1" y="360" text="High-Speed Fiber Link" font="Sans Serif,9,-1,0,50,0,0,0,0,0" localid="u35ad2896bb5" pretext="" role="703" width="161" isinstance="0" posttext="" usefillcolor="1" fillcolor="none" xmi.id="u5dd2d33da35" height="19"/>
+         </assocwidget>
+        </associations>
+       </diagram>
+      </diagrams>
+     </XMI.extension>
+    </UML:Model>
+    <UML:Model visibility="public" isSpecification="false" namespace="m1" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="Entity Relationship Model" name="Entity Relationship Model">
+     <UML:Namespace.ownedElement>
+      <UML:Entity visibility="public" isSpecification="false" namespace="Entity Relationship Model" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="uc523d409c1e" name="PASSENGER">
+       <UML:EntityAttribute visibility="public" isSpecification="false" dbindex_type="1102" xmi.id="u6a855c601b0" values="" allow_null="0" auto_increment="1" attributes="" type="dt_int" name="[PK] passenger_id"/>
+       <UML:EntityAttribute visibility="public" isSpecification="false" dbindex_type="1100" xmi.id="u27d7e9433bf" values="" allow_null="1" auto_increment="0" attributes="" type="dt_string" name="username"/>
+       <UML:EntityAttribute visibility="public" isSpecification="false" dbindex_type="1100" xmi.id="uba94f92135d" values="" allow_null="1" auto_increment="0" attributes="" type="dt_string" name="full_name"/>
+       <UML:EntityAttribute visibility="public" isSpecification="false" dbindex_type="1100" xmi.id="u6a68fd1e382" values="" allow_null="1" auto_increment="0" attributes="" type="dt_int" name="age"/>
+       <UML:UniqueConstraint visibility="public" isSpecification="false" namespace="uc523d409c1e" xmi.id="u3c31e1e5db9" isPrimary="1" name="PK_PASSENGER">
+        <UML:UniqueConstraint.attribute>
+         <UML:EntityAttribute xmi.idref="u6a855c601b0"/>
+        </UML:UniqueConstraint.attribute>
+       </UML:UniqueConstraint>
+      </UML:Entity>
+      <UML:Entity visibility="public" isSpecification="false" namespace="Entity Relationship Model" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="u12fb7bc8c91" name="TRAIN">
+       <UML:EntityAttribute visibility="public" isSpecification="false" dbindex_type="1102" xmi.id="udc68b0ae096" values="" allow_null="0" auto_increment="1" attributes="" type="dt_int" name="[PK] train_no"/>
+       <UML:EntityAttribute visibility="public" isSpecification="false" dbindex_type="1100" xmi.id="u4fe2947fa5f" values="" allow_null="1" auto_increment="0" attributes="" type="dt_string" name="train_name"/>
+       <UML:EntityAttribute visibility="public" isSpecification="false" dbindex_type="1100" xmi.id="u59c3ecde676" values="" allow_null="1" auto_increment="0" attributes="" type="dt_string" name="source"/>
+       <UML:EntityAttribute visibility="public" isSpecification="false" dbindex_type="1100" xmi.id="u30a6e4410fd" values="" allow_null="1" auto_increment="0" attributes="" type="dt_string" name="destination"/>
+       <UML:EntityAttribute visibility="public" isSpecification="false" dbindex_type="1100" xmi.id="u9b58e32bab9" values="" allow_null="1" auto_increment="0" attributes="" type="dt_int" name="total_seats"/>
+       <UML:UniqueConstraint visibility="public" isSpecification="false" namespace="u12fb7bc8c91" xmi.id="u63c5ca46cce" isPrimary="1" name="PK_TRAIN">
+        <UML:UniqueConstraint.attribute>
+         <UML:EntityAttribute xmi.idref="udc68b0ae096"/>
+        </UML:UniqueConstraint.attribute>
+       </UML:UniqueConstraint>
+      </UML:Entity>
+      <UML:Entity visibility="public" isSpecification="false" namespace="Entity Relationship Model" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="u6c713923f37" name="RESERVATION">
+       <UML:EntityAttribute visibility="public" isSpecification="false" dbindex_type="1102" xmi.id="u7671c88edd8" values="" allow_null="0" auto_increment="1" attributes="" type="dt_long" name="[PK] pnr_no"/>
+       <UML:EntityAttribute visibility="public" isSpecification="false" dbindex_type="1101" xmi.id="ua64a7ca2983" values="" allow_null="0" auto_increment="0" attributes="" type="dt_int" name="[FK] passenger_id"/>
+       <UML:EntityAttribute visibility="public" isSpecification="false" dbindex_type="1101" xmi.id="u5a0b60167aa" values="" allow_null="0" auto_increment="0" attributes="" type="dt_int" name="[FK] train_no"/>
+       <UML:EntityAttribute visibility="public" isSpecification="false" dbindex_type="1100" xmi.id="u3df74ef3f31" values="" allow_null="1" auto_increment="0" attributes="" type="dt_int" name="seat_count"/>
+       <UML:EntityAttribute visibility="public" isSpecification="false" dbindex_type="1100" xmi.id="u1601b6cd656" values="" allow_null="1" auto_increment="0" attributes="" type="dt_string" name="status"/>
+       <UML:UniqueConstraint visibility="public" isSpecification="false" namespace="u6c713923f37" xmi.id="u1675b38845e" isPrimary="1" name="PK_RESERVATION">
+        <UML:UniqueConstraint.attribute>
+         <UML:EntityAttribute xmi.idref="u7671c88edd8"/>
+        </UML:UniqueConstraint.attribute>
+       </UML:UniqueConstraint>
+      </UML:Entity>
+      <UML:Entity visibility="public" isSpecification="false" namespace="Entity Relationship Model" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="ud105fea2c3d" name="PAYMENT">
+       <UML:EntityAttribute visibility="public" isSpecification="false" dbindex_type="1102" xmi.id="uebf8a6a1219" values="" allow_null="0" auto_increment="1" attributes="" type="dt_int" name="[PK] payment_id"/>
+       <UML:EntityAttribute visibility="public" isSpecification="false" dbindex_type="1101" xmi.id="u9ad15c88d09" values="" allow_null="0" auto_increment="0" attributes="" type="dt_long" name="[FK] pnr_no"/>
+       <UML:EntityAttribute visibility="public" isSpecification="false" dbindex_type="1100" xmi.id="u11e9ef5c7f3" values="" allow_null="1" auto_increment="0" attributes="" type="dt_float" name="amount"/>
+       <UML:EntityAttribute visibility="public" isSpecification="false" dbindex_type="1100" xmi.id="ub2c7b773f04" values="" allow_null="1" auto_increment="0" attributes="" type="dt_date" name="paid_date"/>
+       <UML:UniqueConstraint visibility="public" isSpecification="false" namespace="ud105fea2c3d" xmi.id="u8a38334f55d" isPrimary="1" name="PK_PAYMENT">
+        <UML:UniqueConstraint.attribute>
+         <UML:EntityAttribute xmi.idref="uebf8a6a1219"/>
+        </UML:UniqueConstraint.attribute>
+       </UML:UniqueConstraint>
+      </UML:Entity>
+      <UML:Entity visibility="public" isSpecification="false" namespace="Entity Relationship Model" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="u22072b959b5" name="CANCELLATION">
+       <UML:EntityAttribute visibility="public" isSpecification="false" dbindex_type="1102" xmi.id="uc096d70e738" values="" allow_null="0" auto_increment="1" attributes="" type="dt_int" name="[PK] cancel_id"/>
+       <UML:EntityAttribute visibility="public" isSpecification="false" dbindex_type="1101" xmi.id="u3643712f611" values="" allow_null="0" auto_increment="0" attributes="" type="dt_long" name="[FK] pnr_no"/>
+       <UML:EntityAttribute visibility="public" isSpecification="false" dbindex_type="1100" xmi.id="u85cc9f7cbd5" values="" allow_null="1" auto_increment="0" attributes="" type="dt_float" name="refund_amount"/>
+       <UML:EntityAttribute visibility="public" isSpecification="false" dbindex_type="1100" xmi.id="ub6e266192a0" values="" allow_null="1" auto_increment="0" attributes="" type="dt_date" name="cancel_date"/>
+       <UML:UniqueConstraint visibility="public" isSpecification="false" namespace="u22072b959b5" xmi.id="u9fe17d72fc3" isPrimary="1" name="PK_CANCELLATION">
+        <UML:UniqueConstraint.attribute>
+         <UML:EntityAttribute xmi.idref="uc096d70e738"/>
+        </UML:UniqueConstraint.attribute>
+       </UML:UniqueConstraint>
+      </UML:Entity>
+      <UML:Association visibility="public" isSpecification="false" namespace="Entity Relationship Model" xmi.id="uc1f98ae4084" name="booked_by">
+       <UML:Association.connection>
+        <UML:AssociationEnd changeability="changeable" visibility="public" isNavigable="true" isSpecification="false" xmi.id="u89856b99515" type="u6c713923f37" name="" multiplicity="1..*" aggregation="none"/>
+        <UML:AssociationEnd changeability="changeable" visibility="public" isNavigable="true" isSpecification="false" xmi.id="u67d33379efc" type="uc523d409c1e" name="" multiplicity="1" aggregation="none"/>
+       </UML:Association.connection>
+      </UML:Association>
+      <UML:Association visibility="public" isSpecification="false" namespace="Entity Relationship Model" xmi.id="ua970ef5a1f2" name="scheduled_on">
+       <UML:Association.connection>
+        <UML:AssociationEnd changeability="changeable" visibility="public" isNavigable="true" isSpecification="false" xmi.id="ua9666e8a107" type="u6c713923f37" name="" multiplicity="0..*" aggregation="none"/>
+        <UML:AssociationEnd changeability="changeable" visibility="public" isNavigable="true" isSpecification="false" xmi.id="u18f3b4da54b" type="u12fb7bc8c91" name="" multiplicity="1" aggregation="none"/>
+       </UML:Association.connection>
+      </UML:Association>
+      <UML:Association visibility="public" isSpecification="false" namespace="Entity Relationship Model" xmi.id="u437a7044afe" name="settles">
+       <UML:Association.connection>
+        <UML:AssociationEnd changeability="changeable" visibility="public" isNavigable="true" isSpecification="false" xmi.id="uc8de855dc4f" type="ud105fea2c3d" name="" multiplicity="1" aggregation="none"/>
+        <UML:AssociationEnd changeability="changeable" visibility="public" isNavigable="true" isSpecification="false" xmi.id="ufcceddd1257" type="u6c713923f37" name="" multiplicity="1" aggregation="none"/>
+       </UML:Association.connection>
+      </UML:Association>
+      <UML:Association visibility="public" isSpecification="false" namespace="Entity Relationship Model" xmi.id="u3b16e5aacaa" name="cancels">
+       <UML:Association.connection>
+        <UML:AssociationEnd changeability="changeable" visibility="public" isNavigable="true" isSpecification="false" xmi.id="u1cd4e834330" type="u22072b959b5" name="" multiplicity="0..1" aggregation="none"/>
+        <UML:AssociationEnd changeability="changeable" visibility="public" isNavigable="true" isSpecification="false" xmi.id="ufc0e46d0814" type="u6c713923f37" name="" multiplicity="1" aggregation="none"/>
+       </UML:Association.connection>
+      </UML:Association>
+     </UML:Namespace.ownedElement>
+     <XMI.extension xmi.extender="umbrello">
+      <diagrams>
+       <diagram showopsig="1" linecolor="#ff0000" snapx="25" showattribassocs="1" snapy="25" linewidth="0" showattsig="1" textcolor="#000000" isopen="1" showpackage="1" showpubliconly="0" showstereotype="1" name="EXP06_entity relationship diagram" font="Sans Serif,9,-1,0,50,0,0,0,0,0" canvasheight="760" canvaswidth="1300" localid="-1" snapcsgrid="0" showgrid="0" showops="1" griddotcolor="#d3d3d3" backgroundcolor="#ffffff" usefillcolor="1" fillcolor="#ffff00" zoom="100" xmi.id="u4df004eea7a" documentation="" showscope="1" snapgrid="0" showatts="1" type="9">
+        <widgets>
+         <entitywidget linecolor="#ff0000" usesdiagramfillcolor="0" linewidth="0" textcolor="#000000" usesdiagramusefillcolor="0" showpubliconly="0" showpackage="1" x="80" showattsigs="601" showstereotype="1" y="80" showattributes="1" font="Sans Serif,9,-1,0,50,0,0,0,0,0" localid="u3b91a5f79c1" width="230" isinstance="0" usefillcolor="1" fillcolor="#ffff00" xmi.id="uc523d409c1e" showscope="1" height="124"/>
+         <entitywidget linecolor="#ff0000" usesdiagramfillcolor="0" linewidth="0" textcolor="#000000" usesdiagramusefillcolor="0" showpubliconly="0" showpackage="1" x="880" showattsigs="601" showstereotype="1" y="80" showattributes="1" font="Sans Serif,9,-1,0,50,0,0,0,0,0" localid="u334329ee7df" width="233" isinstance="0" usefillcolor="1" fillcolor="#ffff00" xmi.id="u12fb7bc8c91" showscope="1" height="144"/>
+         <entitywidget linecolor="#ff0000" usesdiagramfillcolor="0" linewidth="0" textcolor="#000000" usesdiagramusefillcolor="0" showpubliconly="0" showpackage="1" x="480" showattsigs="601" showstereotype="1" y="80" showattributes="1" font="Sans Serif,9,-1,0,50,0,0,0,0,0" localid="uac2bbeb35a0" width="230" isinstance="0" usefillcolor="1" fillcolor="#ffff00" xmi.id="u6c713923f37" showscope="1" height="144"/>
+         <entitywidget linecolor="#ff0000" usesdiagramfillcolor="0" linewidth="0" textcolor="#000000" usesdiagramusefillcolor="0" showpubliconly="0" showpackage="1" x="480" showattsigs="601" showstereotype="1" y="380" showattributes="1" font="Sans Serif,9,-1,0,50,0,0,0,0,0" localid="ud37846cd0d0" width="230" isinstance="0" usefillcolor="1" fillcolor="#ffff00" xmi.id="ud105fea2c3d" showscope="1" height="124"/>
+         <entitywidget linecolor="#ff0000" usesdiagramfillcolor="0" linewidth="0" textcolor="#000000" usesdiagramusefillcolor="0" showpubliconly="0" showpackage="1" x="880" showattsigs="601" showstereotype="1" y="380" showattributes="1" font="Sans Serif,9,-1,0,50,0,0,0,0,0" localid="ucef979c1a26" width="240" isinstance="0" usefillcolor="1" fillcolor="#ffff00" xmi.id="u22072b959b5" showscope="1" height="124"/>
+        </widgets>
+        <messages/>
+        <associations>
+         <assocwidget indexa="1" indexb="1" usesdiagramusefillcolor="0" widgetaid="u6c713923f37" usesdiagramfillcolor="0" fillcolor="#ffff00" linecolor="#ff0000" seqnum="" totalcounta="2" xmi.id="uc1f98ae4084" widgetbid="uc523d409c1e" totalcountb="2" type="519" textcolor="#000000" usefillcolor="1" linewidth="0" font="Sans Serif,9,-1,0,50,0,0,0,0,0">
+          <linepath layout="Polyline">
+           <startpoint startx="480" starty="152"/>
+           <endpoint endx="310" endy="142"/>
+          </linepath>
+          <floatingtext linecolor="#ff0000" usesdiagramfillcolor="1" linewidth="0" textcolor="none" usesdiagramusefillcolor="1" x="319" showstereotype="1" y="137" text="booked_by (1..* : 1)" font="Sans Serif,9,-1,0,50,0,0,0,0,0" localid="uec643b81a11" pretext="" role="703" width="152" isinstance="0" posttext="" usefillcolor="1" fillcolor="none" xmi.id="u28a1f1ace89" height="19"/>
+         </assocwidget>
+         <assocwidget indexa="1" indexb="1" usesdiagramusefillcolor="0" widgetaid="u6c713923f37" usesdiagramfillcolor="0" fillcolor="#ffff00" linecolor="#ff0000" seqnum="" totalcounta="2" xmi.id="ua970ef5a1f2" widgetbid="u12fb7bc8c91" totalcountb="2" type="519" textcolor="#000000" usefillcolor="1" linewidth="0" font="Sans Serif,9,-1,0,50,0,0,0,0,0">
+          <linepath layout="Polyline">
+           <startpoint startx="710" starty="152"/>
+           <endpoint endx="880" endy="152"/>
+          </linepath>
+          <floatingtext linecolor="#ff0000" usesdiagramfillcolor="1" linewidth="0" textcolor="none" usesdiagramusefillcolor="1" x="709" showstereotype="1" y="142" text="scheduled_on (0..* : 1)" font="Sans Serif,9,-1,0,50,0,0,0,0,0" localid="u6802fbe30f3" pretext="" role="703" width="173" isinstance="0" posttext="" usefillcolor="1" fillcolor="none" xmi.id="u561c6887121" height="19"/>
+         </assocwidget>
+         <assocwidget indexa="1" indexb="1" usesdiagramusefillcolor="0" widgetaid="ud105fea2c3d" usesdiagramfillcolor="0" fillcolor="#ffff00" linecolor="#ff0000" seqnum="" totalcounta="2" xmi.id="u437a7044afe" widgetbid="u6c713923f37" totalcountb="2" type="519" textcolor="#000000" usefillcolor="1" linewidth="0" font="Sans Serif,9,-1,0,50,0,0,0,0,0">
+          <linepath layout="Polyline">
+           <startpoint startx="595" starty="380"/>
+           <endpoint endx="595" endy="224"/>
+          </linepath>
+          <floatingtext linecolor="#ff0000" usesdiagramfillcolor="1" linewidth="0" textcolor="none" usesdiagramusefillcolor="1" x="537" showstereotype="1" y="292" text="settles (1 : 1)" font="Sans Serif,9,-1,0,50,0,0,0,0,0" localid="u1650e90109f" pretext="" role="703" width="117" isinstance="0" posttext="" usefillcolor="1" fillcolor="none" xmi.id="uf9b11ef55bc" height="19"/>
+         </assocwidget>
+         <assocwidget indexa="1" indexb="1" usesdiagramusefillcolor="0" widgetaid="u22072b959b5" usesdiagramfillcolor="0" fillcolor="#ffff00" linecolor="#ff0000" seqnum="" totalcounta="2" xmi.id="u3b16e5aacaa" widgetbid="u6c713923f37" totalcountb="2" type="519" textcolor="#000000" usefillcolor="1" linewidth="0" font="Sans Serif,9,-1,0,50,0,0,0,0,0">
+          <linepath layout="Polyline">
+           <startpoint startx="880" starty="442"/>
+           <endpoint endx="710" endy="152"/>
+          </linepath>
+          <floatingtext linecolor="#ff0000" usesdiagramfillcolor="1" linewidth="0" textcolor="none" usesdiagramusefillcolor="1" x="726" showstereotype="1" y="287" text="cancels (0..1 : 1)" font="Sans Serif,9,-1,0,50,0,0,0,0,0" localid="u2adbeb2eb0a" pretext="" role="703" width="138" isinstance="0" posttext="" usefillcolor="1" fillcolor="none" xmi.id="ucbfd13ed95c" height="19"/>
+         </assocwidget>
+        </associations>
+       </diagram>
+      </diagrams>
+     </XMI.extension>
+    </UML:Model>
+   </UML:Namespace.ownedElement>
+  </UML:Model>
+ </XMI.content>
+ <XMI.extensions xmi.extender="umbrello">
+  <docsettings viewid="ub404467cf59" uniqueid="ub10ee959a72" documentation=""/>
+  <listview>
+   <listitem open="1" type="800" id="Views">
+    <listitem open="1" type="821" id="Component View">
+     <listitem open="0" type="819" id="uc0b11fd1497" label="EXP06_component diagram"/>
+     <listitem open="1" type="822" id="ueacab278ca4"/>
+     <listitem open="1" type="822" id="u7b439466ad7"/>
+     <listitem open="1" type="822" id="uc228bb7b8e9"/>
+     <listitem open="1" type="822" id="ucf99fb16efb"/>
+     <listitem open="1" type="822" id="u2038b476fce"/>
+    </listitem>
+    <listitem open="1" type="827" id="Deployment View">
+     <listitem open="0" type="825" id="u41e7ae8b374" label="EXP06_deployment diagram"/>
+     <listitem open="1" type="828" id="u79f9d23889b"/>
+     <listitem open="1" type="828" id="ubd8d87d680b"/>
+     <listitem open="1" type="828" id="u70eb1689370"/>
+    </listitem>
+    <listitem open="1" type="836" id="Entity Relationship Model">
+     <listitem open="0" type="834" id="u4df004eea7a" label="EXP06_entity relationship diagram"/>
+     <listitem open="1" type="837" id="uc523d409c1e">
+      <listitem open="0" type="838" id="u6a855c601b0"/>
+      <listitem open="0" type="838" id="u27d7e9433bf"/>
+      <listitem open="0" type="838" id="uba94f92135d"/>
+      <listitem open="0" type="838" id="u6a68fd1e382"/>
+     </listitem>
+     <listitem open="1" type="837" id="u12fb7bc8c91">
+      <listitem open="0" type="838" id="udc68b0ae096"/>
+      <listitem open="0" type="838" id="u4fe2947fa5f"/>
+      <listitem open="0" type="838" id="u59c3ecde676"/>
+      <listitem open="0" type="838" id="u30a6e4410fd"/>
+      <listitem open="0" type="838" id="u9b58e32bab9"/>
+     </listitem>
+     <listitem open="1" type="837" id="u6c713923f37">
+      <listitem open="0" type="838" id="u7671c88edd8"/>
+      <listitem open="0" type="838" id="ua64a7ca2983"/>
+      <listitem open="0" type="838" id="u5a0b60167aa"/>
+      <listitem open="0" type="838" id="u3df74ef3f31"/>
+      <listitem open="0" type="838" id="u1601b6cd656"/>
+     </listitem>
+     <listitem open="1" type="837" id="ud105fea2c3d">
+      <listitem open="0" type="838" id="uebf8a6a1219"/>
+      <listitem open="0" type="838" id="u9ad15c88d09"/>
+      <listitem open="0" type="838" id="u11e9ef5c7f3"/>
+      <listitem open="0" type="838" id="ub2c7b773f04"/>
+     </listitem>
+     <listitem open="1" type="837" id="u22072b959b5">
+      <listitem open="0" type="838" id="uc096d70e738"/>
+      <listitem open="0" type="838" id="u3643712f611"/>
+      <listitem open="0" type="838" id="u85cc9f7cbd5"/>
+      <listitem open="0" type="838" id="ub6e266192a0"/>
+     </listitem>
+    </listitem>
+    <listitem open="1" type="801" id="Logical View">
+     <listitem open="0" type="809" id="u42554c5dd7a" label="EXP06_activity diagram"/>
+     <listitem open="0" type="807" id="ub404467cf59" label="EXP06_class diagram"/>
+     <listitem open="0" type="806" id="u0458b3a934f" label="EXP06_communication diagram"/>
+     <listitem open="0" type="810" id="u7d26b885d5c" label="EXP06_sequence diagram"/>
+     <listitem open="0" type="808" id="u63c0b7215f2" label="EXP06_state diagram"/>
+     <listitem open="0" type="830" id="Datatypes">
+      <listitem open="0" type="829" id="dt_int"/>
+      <listitem open="0" type="829" id="dt_char"/>
+      <listitem open="0" type="829" id="dt_bool"/>
+      <listitem open="0" type="829" id="dt_float"/>
+      <listitem open="0" type="829" id="dt_double"/>
+      <listitem open="0" type="829" id="dt_short"/>
+      <listitem open="0" type="829" id="dt_long"/>
+      <listitem open="0" type="829" id="dt_uint"/>
+      <listitem open="0" type="829" id="dt_ushort"/>
+      <listitem open="0" type="829" id="dt_ulong"/>
+      <listitem open="0" type="829" id="dt_string"/>
+      <listitem open="0" type="829" id="dt_date"/>
+     </listitem>
+     <listitem open="1" type="813" id="ua19e116522c">
+      <listitem open="0" type="814" id="u2222175b158"/>
+      <listitem open="0" type="814" id="ub663087807a"/>
+      <listitem open="0" type="814" id="u64cfc4d364c"/>
+      <listitem open="0" type="815" id="u1eb4ee72992"/>
+      <listitem open="0" type="815" id="u8d459ae09b9"/>
+     </listitem>
+     <listitem open="1" type="813" id="ue2e95a81f56">
+      <listitem open="0" type="814" id="ude8f3a973dc"/>
+      <listitem open="0" type="814" id="ub7dc4d31342"/>
+      <listitem open="0" type="814" id="u5d6d807988d"/>
+      <listitem open="0" type="815" id="uae77a5ab25d"/>
+      <listitem open="0" type="815" id="u791ce1e3c54"/>
+      <listitem open="0" type="815" id="ub3ec6327852"/>
+     </listitem>
+     <listitem open="1" type="813" id="ucea8f7334ed">
+      <listitem open="0" type="814" id="u2056a53c313"/>
+      <listitem open="0" type="814" id="uc1b5356e77a"/>
+      <listitem open="0" type="815" id="u59ff5faaedc"/>
+      <listitem open="0" type="815" id="u7e626c59ff6"/>
+      <listitem open="0" type="815" id="ufd2bd54a8cd"/>
+     </listitem>
+     <listitem open="1" type="813" id="u79657195042">
+      <listitem open="0" type="814" id="u5e2840baf5b"/>
+      <listitem open="0" type="814" id="u9bc79451b8a"/>
+      <listitem open="0" type="814" id="ua120fd1ebe7"/>
+      <listitem open="0" type="815" id="u739f5bbd782"/>
+      <listitem open="0" type="815" id="u937219bbabc"/>
+      <listitem open="0" type="815" id="ucc54e158d91"/>
+     </listitem>
+     <listitem open="1" type="813" id="u216d2035d38">
+      <listitem open="0" type="814" id="ue4d09c7400f"/>
+      <listitem open="0" type="814" id="u0084216a36c"/>
+      <listitem open="0" type="814" id="u8357fb755f6"/>
+      <listitem open="0" type="815" id="ud89d2eba78e"/>
+      <listitem open="0" type="815" id="uaf5b7cf679a"/>
+     </listitem>
+     <listitem open="1" type="813" id="u25479a63357">
+      <listitem open="0" type="814" id="uaf20c04b05f"/>
+      <listitem open="0" type="814" id="u29c5dd3b53d"/>
+      <listitem open="0" type="814" id="ufb8d88123b7"/>
+      <listitem open="0" type="815" id="ube2e739b0b1"/>
+      <listitem open="0" type="815" id="u08763e54a0b"/>
+     </listitem>
+     <listitem open="1" type="813" id="u99ba8a4c1ab">
+      <listitem open="0" type="814" id="u4f2723aa6f2"/>
+      <listitem open="0" type="814" id="ubdda44f9889"/>
+      <listitem open="0" type="814" id="ue0269bb5c03"/>
+      <listitem open="0" type="815" id="u6526c84212b"/>
+      <listitem open="0" type="815" id="ub60051f6afb"/>
+     </listitem>
+     <listitem open="1" type="817" id="ube0e073d413">
+      <listitem open="0" type="815" id="u709e5c35caf"/>
+      <listitem open="0" type="815" id="u77427081571"/>
+     </listitem>
+    </listitem>
+    <listitem open="1" type="802" id="Use Case View">
+     <listitem open="0" type="805" id="u2d7839e6e50" label="EXP06_use case diagram"/>
+     <listitem open="1" type="811" id="u989c5a33efe"/>
+     <listitem open="1" type="811" id="u29c9b161746"/>
+     <listitem open="1" type="811" id="ub527ae1ab15"/>
+     <listitem open="1" type="811" id="u0f627f8a554"/>
+     <listitem open="1" type="812" id="u31fff346d87"/>
+     <listitem open="1" type="812" id="uaa3226115f4"/>
+     <listitem open="1" type="812" id="u9ca7d7c2896"/>
+     <listitem open="1" type="812" id="uce2f973fb81"/>
+     <listitem open="1" type="812" id="u76912eaf571"/>
+     <listitem open="1" type="812" id="u667887d295c"/>
+     <listitem open="1" type="812" id="uc4c3a6ba90f"/>
+     <listitem open="1" type="812" id="u5142acf3073"/>
+     <listitem open="1" type="812" id="ucbd145e000f"/>
+    </listitem>
+   </listitem>
+  </listview>
+  <codegeneration>
+   <codegenerator language="C++"/>
+  </codegeneration>
+ </XMI.extensions>
+</XMI>
